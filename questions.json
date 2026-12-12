@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12b",
+ "version": "2026-12-12c",
  "courses": [
   {
    "id": "PHY101",
@@ -926,6 +926,711 @@
    ],
    "a": 1,
    "e": "Discharge Q = A × v = 0.05 × 4 = 0.2 m³/s."
+  },
+  {
+   "id": "CA2526A-03",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A thermometer reads 20 °C in ice water and 100 °C in boiling water. What is the Fahrenheit value at 60 °C?",
+   "o": [
+    "120 °F",
+    "132 °F",
+    "140 °F",
+    "150 °F"
+   ],
+   "a": 2,
+   "e": "F = (9/5)C + 32 = (9/5)(60) + 32 = 108 + 32 = 140 °F. (The faulty-thermometer details look like a distractor; the options only fit a straight conversion of 60 °C.)"
+  },
+  {
+   "id": "CA2526A-16",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Convert a temperature measurement of 250 °C into kelvin.",
+   "o": [
+    "523.2 K",
+    "−209.7 K",
+    "709.7 K",
+    "−23.2 K"
+   ],
+   "a": 0,
+   "e": "T = θ + 273.15 = 250 + 273.15 = 523.2 K."
+  },
+  {
+   "id": "CA2526A-19",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "On the temperature scale of Adebayo's thermometer, the resistance values were 5 Ω and 75 Ω at the cool and hot fixed points (0 °C and 100 °C) respectively. If an object measures 60 Ω, what is the corresponding temperature in kelvin?",
+   "o": [
+    "320.3 K",
+    "335.5 K",
+    "351.6 K",
+    "373.1 K"
+   ],
+   "a": 2,
+   "e": "θ = (R − R₀)/(R₁₀₀ − R₀) × 100 = (60 − 5)/(75 − 5) × 100 = 78.6 °C. T = 78.6 + 273 = 351.6 K."
+  },
+  {
+   "id": "CA2526A-24",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A Kelvin thermometer and a Fahrenheit thermometer both give the same reading for a certain sample. The corresponding Celsius temperature is:",
+   "o": [
+    "232.0 °C",
+    "614.0 °C",
+    "301.0 °C",
+    "574.0 °C"
+   ],
+   "a": 2,
+   "e": "Set K = F: θ + 273.15 = (9/5)θ + 32, so 0.8θ = 241.15 and θ = 301.4 °C (reading 574.6 on both scales). (Note: The original options were printed without decimal points (2320, 6140, 3010, 5740 °C); they are shown here as 232.0, 614.0, 301.0, 574.0.)"
+  },
+  {
+   "id": "CA2526A-27",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A platinum-resistance thermometer has a resistance of 4 Ω at 0 °C and 12 Ω at 100 °C. Assuming that the resistance changes uniformly with temperature, calculate the resistance of the thermometer when the temperature is 45 °C.",
+   "o": [
+    "6.4 Ω",
+    "7.6 Ω",
+    "8.2 Ω",
+    "9.4 Ω"
+   ],
+   "a": 1,
+   "e": "R = R₀ + (R₁₀₀ − R₀) × θ/100 = 4 + 8 × 0.45 = 7.6 Ω."
+  },
+  {
+   "id": "CA2526A-31",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The temperature and pressure at which the solid, liquid and vapour phases of a pure substance can coexist in equilibrium is called its ........ point.",
+   "o": [
+    "Anomalous",
+    "Regelation",
+    "Balancing",
+    "Triple"
+   ],
+   "a": 3,
+   "e": "The triple point (for water: 273.16 K at 611.7 Pa). It is used as the fixed point of the kelvin scale."
+  },
+  {
+   "id": "CA2526A-41",
+   "course": "PHY103",
+   "topic": "Thermal expansion",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "In a bimetallic strip, when heated, the strip bends towards:",
+   "o": [
+    "The metal with lower thermal expansion",
+    "The metal with higher thermal expansion",
+    "The midpoint of the strip",
+    "No particular direction"
+   ],
+   "a": 0,
+   "e": "The metal that expands more becomes the longer, outer side of the curve, so the strip bends towards the metal that expands less."
+  },
+  {
+   "id": "CA2526A-04",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A gas occupies 3.0 L at 300 K. What will be its volume at 450 K if pressure remains constant?",
+   "o": [
+    "3.5 L",
+    "4.0 L",
+    "4.5 L",
+    "5.0 L"
+   ],
+   "a": 2,
+   "e": "Charles's law: V₂ = V₁ × T₂/T₁ = 3.0 × 450/300 = 4.5 L."
+  },
+  {
+   "id": "CA2526A-07",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A 0.10 m³ tank contains gas at 2.0 × 10⁵ Pa. If the temperature doubles at constant volume, what is the final pressure?",
+   "o": [
+    "2.0 × 10⁵ Pa",
+    "3.0 × 10⁵ Pa",
+    "4.0 × 10⁵ Pa",
+    "6.0 × 10⁵ Pa"
+   ],
+   "a": 2,
+   "e": "Pressure law: P ∝ T at constant volume, so doubling T doubles P: 4.0 × 10⁵ Pa."
+  },
+  {
+   "id": "CA2526A-10",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A 1.0 m³ container holds 2 moles of ideal gas at 300 K. Calculate the pressure.",
+   "o": [
+    "2.49 × 10³ Pa",
+    "4.98 × 10³ Pa",
+    "4.98 × 10⁴ Pa",
+    "2.49 × 10⁵ Pa"
+   ],
+   "a": 1,
+   "e": "P = nRT/V = 2 × 8.31 × 300 ÷ 1.0 = 4.99 × 10³ Pa ≈ 4.98 × 10³ Pa."
+  },
+  {
+   "id": "CA2526A-17",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A gas at 300 K is heated to 600 K at constant pressure. What happens to its volume?",
+   "o": [
+    "Halves",
+    "Remains constant",
+    "Doubles",
+    "Quadruples"
+   ],
+   "a": 2,
+   "e": "V ∝ T at constant pressure; T doubles, so V doubles."
+  },
+  {
+   "id": "CA2526A-38",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Pure helium gas initially has volume 15 L, pressure 2.0 atm and temperature 300 K. If the volume decreases to 12 L and pressure increases to 3.5 atm, what is the final temperature?",
+   "o": [
+    "360 K",
+    "390 K",
+    "420 K",
+    "450 K"
+   ],
+   "a": 2,
+   "e": "P₁V₁/T₁ = P₂V₂/T₂, so T₂ = T₁ × P₂V₂/(P₁V₁) = 300 × (3.5 × 12)/(2.0 × 15) = 300 × 42/30 = 420 K."
+  },
+  {
+   "id": "CA2526A-32",
+   "course": "PHY103",
+   "topic": "Kinetic theory",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The pressure of an ideal gas is increased by keeping temperature constant. The kinetic energy of molecules",
+   "o": [
+    "Decreases",
+    "Increases",
+    "Remains the same",
+    "Increases or decreases depending on the nature of gas"
+   ],
+   "a": 2,
+   "e": "Average KE = (3/2)kT depends only on temperature. Same temperature, same KE."
+  },
+  {
+   "id": "CA2526A-21",
+   "course": "PHY103",
+   "topic": "Heat",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Calculate the heat energy lost when 10 g of boiling water changes to ice at 0 °C. (Specific latent heat of ice = 336 J/g, specific heat capacity of water = 4.2 J g⁻¹ K⁻¹.)",
+   "o": [
+    "4200 J",
+    "3360 J",
+    "10800 J",
+    "7560 J"
+   ],
+   "a": 3,
+   "e": "Cooling 100 → 0 °C: mcΔθ = 10 × 4.2 × 100 = 4200 J. Freezing: mL = 10 × 336 = 3360 J. Total = 7560 J."
+  },
+  {
+   "id": "CA2526A-26",
+   "course": "PHY103",
+   "topic": "Heat",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The heat given to a substance during a phase change is",
+   "o": [
+    "Latent heat",
+    "Thermal capacity",
+    "None of the above",
+    "Specific heat"
+   ],
+   "a": 0,
+   "e": "Latent ('hidden') heat changes the state without changing the temperature."
+  },
+  {
+   "id": "CA2526A-35",
+   "course": "PHY103",
+   "topic": "Heat",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "What is the specific heat capacity of a metal if 135 kJ of heat is required to raise 4.1 kg of it from 18.0 °C to 37.2 °C?",
+   "o": [
+    "8.60 × 10² J kg⁻¹ K⁻¹",
+    "1.25 × 10³ J kg⁻¹ K⁻¹",
+    "1.72 × 10³ J kg⁻¹ K⁻¹",
+    "2.10 × 10³ J kg⁻¹ K⁻¹"
+   ],
+   "a": 2,
+   "e": "c = Q/(mΔθ) = 135 000 ÷ (4.1 × 19.2) = 1.72 × 10³ J kg⁻¹ K⁻¹."
+  },
+  {
+   "id": "CA2526A-23",
+   "course": "PHY103",
+   "topic": "Heat",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "On heating, a solid is directly converted into a gaseous state. This process is",
+   "o": [
+    "Evaporation",
+    "Sublimation",
+    "Diffusion",
+    "Condensation"
+   ],
+   "a": 1,
+   "e": "Solid → gas without passing through the liquid state is sublimation (e.g. iodine, naphthalene, dry ice)."
+  },
+  {
+   "id": "CA2526A-33",
+   "course": "PHY103",
+   "topic": "Thermal expansion",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Which equation is INCORRECT in thermal expansion of matter, regarding the relationship between the coefficients of linear (α), area (β) and volume (γ) expansion?",
+   "o": [
+    "β = 2α",
+    "α = 0.5β",
+    "α/1 = β/2 = γ/3",
+    "2α = 3γ"
+   ],
+   "a": 3,
+   "e": "β = 2α and γ = 3α, so α = β/2 = γ/3. 2α = 3γ would mean γ is smaller than α, which is false. (Note: Option C is garbled in the screenshot; it is shown here as the standard relation α/1 = β/2 = γ/3.)"
+  },
+  {
+   "id": "CA2526A-39",
+   "course": "PHY103",
+   "topic": "Thermal expansion",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A liquid has a volume expansivity γ = 3.6 × 10⁻⁴ °C⁻¹. If its initial volume is 0.50 m³ and the temperature rises by 40 °C, what is the change in volume?",
+   "o": [
+    "3.6 × 10⁻³ m³",
+    "5.4 × 10⁻³ m³",
+    "7.2 × 10⁻³ m³",
+    "1.0 × 10⁻² m³"
+   ],
+   "a": 2,
+   "e": "ΔV = γV₀Δθ = 3.6 × 10⁻⁴ × 0.50 × 40 = 7.2 × 10⁻³ m³."
+  },
+  {
+   "id": "CA2526A-47",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The zeroth law of thermodynamics defines:",
+   "o": [
+    "Internal energy",
+    "Enthalpy",
+    "Temperature",
+    "Entropy"
+   ],
+   "a": 2,
+   "e": "If A and B are each in thermal equilibrium with C, they are in equilibrium with each other. The shared property is temperature."
+  },
+  {
+   "id": "CA2526A-45",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A gas does 1500 J of work while absorbing 2200 J of heat. What is the change in internal energy?",
+   "o": [
+    "700 J",
+    "1500 J",
+    "2200 J",
+    "3700 J"
+   ],
+   "a": 0,
+   "e": "First law: ΔU = Q − W = 2200 − 1500 = 700 J."
+  },
+  {
+   "id": "CA2526A-42",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "For a cyclic process, the net change in internal energy is",
+   "o": [
+    "Positive",
+    "Negative",
+    "Zero",
+    "Infinite"
+   ],
+   "a": 2,
+   "e": "Internal energy depends only on the state. A cycle returns to the starting state, so ΔU = 0."
+  },
+  {
+   "id": "CA2526A-13",
+   "course": "PHY103",
+   "topic": "Heat engines",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A heat engine absorbs 1200 J from a hot reservoir and rejects 900 J to a cold reservoir. Its efficiency is:",
+   "o": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ],
+   "a": 2,
+   "e": "W = 1200 − 900 = 300 J. Efficiency = W/Q_H = 300/1200 = 25%."
+  },
+  {
+   "id": "CA2526A-12",
+   "course": "PHY103",
+   "topic": "Heat engines",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The efficiency of a heat engine is 25%. If it absorbs 800 J of heat, how much work does it perform?",
+   "o": [
+    "100 J",
+    "200 J",
+    "300 J",
+    "400 J"
+   ],
+   "a": 1,
+   "e": "W = efficiency × Q_H = 0.25 × 800 = 200 J."
+  },
+  {
+   "id": "CA2526A-01",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The ratio of stress to strain within the elastic limit is called",
+   "o": [
+    "Pressure constant",
+    "Work done",
+    "Modulus of elasticity",
+    "Elastic constant"
+   ],
+   "a": 2,
+   "e": "Hooke's law: stress/strain = constant = modulus of elasticity."
+  },
+  {
+   "id": "CA2526A-02",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The energy stored in a stretched wire due to elastic deformation is called:",
+   "o": [
+    "Kinetic energy",
+    "Potential energy",
+    "Strain energy",
+    "Thermal energy"
+   ],
+   "a": 2,
+   "e": "Elastic strain energy = ½ × force × extension."
+  },
+  {
+   "id": "CA2526A-14",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Which of the following is the correct unit of Young's modulus?",
+   "o": [
+    "Pascal (Pa)",
+    "Newton (N)",
+    "Joule (J)",
+    "Watt (W)"
+   ],
+   "a": 0,
+   "e": "Young's modulus = stress ÷ strain. Strain has no unit, so the unit is that of stress: N/m² = Pa."
+  },
+  {
+   "id": "CA2526A-15",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "If the length of a wire is doubled, its Young modulus becomes",
+   "o": [
+    "Zero",
+    "Half",
+    "Double",
+    "Remains unchanged"
+   ],
+   "a": 3,
+   "e": "Young's modulus is a property of the material, not of the wire's size or shape."
+  },
+  {
+   "id": "CA2526A-28",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Bulk modulus is related to what?",
+   "o": [
+    "Change in length",
+    "Change in shape",
+    "Change in volume",
+    "Change in mass"
+   ],
+   "a": 2,
+   "e": "Bulk modulus = pressure ÷ volumetric strain (−ΔV/V)."
+  },
+  {
+   "id": "CA2526A-34",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Shear modulus is also called what?",
+   "o": [
+    "Young modulus",
+    "Modulus of rigidity",
+    "Bulk modulus",
+    "None of the above"
+   ],
+   "a": 1,
+   "e": "Shear modulus = modulus of rigidity (G or η): resistance to change of shape."
+  },
+  {
+   "id": "CA2526A-43",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The Young modulus of elasticity and rigidity (shear) modulus of a material are 150 GPa and 50 GPa respectively. Find the Poisson ratio.",
+   "o": [
+    "70",
+    "1.5",
+    "2.5",
+    "0.5"
+   ],
+   "a": 3,
+   "e": "E = 2G(1 + σ), so σ = E/(2G) − 1 = 150/100 − 1 = 0.5."
+  },
+  {
+   "id": "CA2526A-11",
+   "course": "PHY103",
+   "topic": "Elasticity / SHM",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A force of 140 N stretches a horizontal spring by 0.25 m with a 0.7 kg block attached. Spring constant = 1200 N/m. If the system performs SHM, the maximum acceleration is:",
+   "o": [
+    "600 m/s²",
+    "360 000 m/s²",
+    "200 m/s²",
+    "0.125 m/s²"
+   ],
+   "a": 2,
+   "e": "The greatest acceleration is at the greatest extension, where the restoring force is 140 N: a = F/m = 140 ÷ 0.7 = 200 m/s². (Note: The data do not agree: 140 N ÷ 0.25 m gives k = 560 N/m, not 1200 N/m (with k = 1200 N/m, a = kA/m ≈ 429 m/s², not an option). 200 m/s² is the expected answer.)"
+  },
+  {
+   "id": "CA2526A-05",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The pressure at a certain depth in a liquid column is given by:",
+   "o": [
+    "P = hρg",
+    "P = hρ/g",
+    "P = g/(hρ)",
+    "P = hg"
+   ],
+   "a": 0,
+   "e": "Pressure from a liquid column = depth × density × g."
+  },
+  {
+   "id": "CA2526A-44",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The pressure at a point in a liquid at rest depends on",
+   "o": [
+    "Shape of the container",
+    "Volume of the container",
+    "Depth and density",
+    "Surface tension"
+   ],
+   "a": 2,
+   "e": "P = hρg: only depth, density (and g) matter, not the shape or size of the container."
+  },
+  {
+   "id": "CA2526A-36",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Which of the following statements about pressure in a fluid at rest is correct?",
+   "o": [
+    "It acts only in the direction of gravity",
+    "It acts in all directions equally",
+    "It depends only on the surface area of the fluid",
+    "It is always directed downward"
+   ],
+   "a": 1,
+   "e": "At any point in a fluid at rest, pressure is the same in every direction."
+  },
+  {
+   "id": "CA2526A-18",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A hydraulic press works on the principle of:",
+   "o": [
+    "Archimedes' principle",
+    "Bernoulli's theorem",
+    "Pascal's law",
+    "Newton's second law"
+   ],
+   "a": 2,
+   "e": "Pressure applied to an enclosed fluid is transmitted equally everywhere (Pascal), so a small force on a small piston gives a large force on a large piston."
+  },
+  {
+   "id": "CA2526A-29",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The buoyant force on a body immersed in a fluid equals",
+   "o": [
+    "Weight of fluid displaced",
+    "Weight of the body displaced",
+    "Mass of the fluid displaced",
+    "Volume of the body displaced"
+   ],
+   "a": 0,
+   "e": "Archimedes' principle: upthrust = weight of fluid displaced."
+  },
+  {
+   "id": "CA2526A-20",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "An open glass tube is immersed in mercury so that 8 cm extends above the mercury level. The tube is sealed and raised vertically by 46 cm. (Atmospheric pressure = 76 cm of Hg.) The length of the air column now is:",
+   "o": [
+    "6 cm",
+    "22 cm",
+    "38 cm",
+    "16 cm"
+   ],
+   "a": 3,
+   "e": "Top of tube is now 54 cm above the outside mercury. If the air column is l, mercury inside stands (54 − l) cm high, so air pressure = 76 − (54 − l) = 22 + l. Boyle: 76 × 8 = l(22 + l), so l² + 22l − 608 = 0, giving l = 16 cm."
+  },
+  {
+   "id": "CA2526A-06",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The velocity of flowing water of density 1000 kg/m³ is increased from 2 m/s to 6 m/s in a horizontal pipe. Calculate the drop in pressure in Pa.",
+   "o": [
+    "8000",
+    "16000",
+    "2000",
+    "6000"
+   ],
+   "a": 1,
+   "e": "Bernoulli (level pipe): ΔP = ½ρ(v₂² − v₁²) = ½ × 1000 × (36 − 4) = 16 000 Pa."
+  },
+  {
+   "id": "CA2526A-22",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "In a pipe used in a Bernoulli experiment, the change in potential energy per unit volume is 50 J m⁻³ and the change in kinetic energy per unit volume is 40 J m⁻³. Calculate the change in pressure in J m⁻³.",
+   "o": [
+    "10",
+    "0.8",
+    "90",
+    "1.25"
+   ],
+   "a": 2,
+   "e": "Bernoulli: pressure + KE/volume + PE/volume = constant, so the pressure changes by 50 + 40 = 90 J m⁻³ (= 90 Pa)."
+  },
+  {
+   "id": "CA2526A-08",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Statement I: Hot water flows faster than cold water. Statement II: Soap water has higher surface tension than fresh water.",
+   "o": [
+    "I is false; II is true",
+    "I is true; II is false",
+    "Both true",
+    "Both false"
+   ],
+   "a": 1,
+   "e": "Hot water is less viscous, so it flows faster (I true). Soap lowers surface tension (II false)."
+  },
+  {
+   "id": "CA2526A-09",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "Water rises to a height of 4 cm in a capillary tube when the tube is immersed vertically in water. What will be the length of the water column in the capillary tube if it is immersed at an angle of 60° with the vertical?",
+   "o": [
+    "4 cm",
+    "6 cm",
+    "8 cm",
+    "2 cm"
+   ],
+   "a": 2,
+   "e": "The vertical height stays 4 cm, so the length along the tilted tube is l = h/cos 60° = 4/0.5 = 8 cm."
+  },
+  {
+   "id": "CA2526A-40",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A capillary tube of radius 1.5 × 10⁻³ m is inserted in water (T = 0.072 N m⁻¹, ρ = 1000 kg m⁻³, g = 9.8 m s⁻²). Find the rise in height (θ = 0°).",
+   "o": [
+    "0.0049 m",
+    "0.0098 m",
+    "0.0196 m",
+    "0.0392 m"
+   ],
+   "a": 1,
+   "e": "h = 2T cos θ/(ρgr) = 2 × 0.072 ÷ (1000 × 9.8 × 1.5 × 10⁻³) = 0.144 ÷ 14.7 = 0.0098 m."
+  },
+  {
+   "id": "CA2526A-37",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "The dimensional formula of surface tension is",
+   "o": [
+    "[M L⁻¹ T⁻²]",
+    "[M L² T⁻²]",
+    "[M L T⁻¹]",
+    "[M L⁰ T⁻²]"
+   ],
+   "a": 3,
+   "e": "Surface tension = force/length = (kg m s⁻²)/m = kg s⁻², i.e. [M L⁰ T⁻²]."
+  },
+  {
+   "id": "CA2526A-25",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "What is the viscous force in a liquid of viscosity 0.5 Pa s which covers an area of 0.4 m² with a velocity gradient of 200 s⁻¹?",
+   "o": [
+    "20 N",
+    "60 N",
+    "80 N",
+    "40 N"
+   ],
+   "a": 3,
+   "e": "Newton's law of viscosity: F = ηA(dv/dx) = 0.5 × 0.4 × 200 = 40 N."
+  },
+  {
+   "id": "CA2526A-30",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "A metal sphere of diameter 10 mm is dropped into glycerin. Viscous force = 2.5 N. Terminal velocity = 6 m/s. The coefficient of viscosity η is:",
+   "o": [
+    "3.01 N s/m²",
+    "5.60 N s/m²",
+    "4.42 N s/m²",
+    "2.32 N s/m²"
+   ],
+   "a": 2,
+   "e": "Stokes: F = 6πηrv, so η = 2.5 ÷ (6π × 0.005 × 6) = 2.5 ÷ 0.565 = 4.42 N s/m²."
+  },
+  {
+   "id": "CA2526A-46",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "2025/26 PHY-CM103 CA, Group A",
+   "q": "In Poiseuille's equation, if the radius of the pipe is reduced by half, by what factor is the flow rate affected?",
+   "o": [
+    "Increase by factor 16",
+    "Reduce by factor 16",
+    "Increase by factor 8",
+    "Indeterminate"
+   ],
+   "a": 1,
+   "e": "Poiseuille: flow rate ∝ r⁴. (½)⁴ = 1/16, so the flow rate falls to 1/16."
   }
  ]
 }

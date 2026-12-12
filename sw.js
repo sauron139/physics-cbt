@@ -1,5 +1,5 @@
 /* Offline support: cache the app shell; questions.json is fetched fresh when online, cached for offline. */
-const CACHE = 'phy-cbt-v1';
+const CACHE = 'phy-cbt-v2';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'questions.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'figs/q03.png', 'figs/q07.png', 'figs/q32.png', 'figs/q38.png'];
 
