@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12c",
+ "version": "2026-12-12d",
  "courses": [
   {
    "id": "PHY101",
@@ -1631,6 +1631,111 @@
    ],
    "a": 1,
    "e": "Poiseuille: flow rate ∝ r⁴. (½)⁴ = 1/16, so the flow rate falls to 1/16."
+  },
+  {
+   "id": "CA2526C2-01",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "If the pipe diameter is halved, the velocity of flow becomes",
+   "o": [
+    "Half",
+    "Double",
+    "Four times",
+    "One fourth"
+   ],
+   "a": 2,
+   "e": "Continuity: Av = constant, and A ∝ d². Halving d makes A one quarter, so v becomes four times as large."
+  },
+  {
+   "id": "CA2526C2-02",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "A gas at 2.0 atm and 4.0 L is expanded to 8.0 L at constant temperature. What is the new pressure?",
+   "o": [
+    "0.5 atm",
+    "1.0 atm",
+    "1.5 atm",
+    "2.0 atm"
+   ],
+   "a": 1,
+   "e": "Boyle's law: P₁V₁ = P₂V₂, so P₂ = 2.0 × 4.0 ÷ 8.0 = 1.0 atm."
+  },
+  {
+   "id": "CA2526C2-05",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "An irreversible process is characterized by:",
+   "o": [
+    "No change in entropy",
+    "Decrease in entropy",
+    "Constant internal energy",
+    "Increase in entropy"
+   ],
+   "a": 3,
+   "e": "Second law: in any irreversible process the total entropy (system + surroundings) increases. Only an ideal reversible process keeps it constant."
+  },
+  {
+   "id": "CA2526C2-07",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "A capillary tube of radius 0.42 mm is dipped into a liquid with: surface tension = 0.085 N/m, contact angle = 32°, density = 1260 kg/m³. The height of rise/fall is:",
+   "o": [
+    "2.78 cm",
+    "27.35 cm",
+    "3.28 cm",
+    "32.8 cm"
+   ],
+   "a": 0,
+   "e": "h = 2T cos θ/(ρgr) = 2 × 0.085 × cos 32° ÷ (1260 × 9.8 × 0.42 × 10⁻³) = 0.1442 ÷ 5.186 = 0.0278 m = 2.78 cm (a rise, since θ < 90°)."
+  },
+  {
+   "id": "CA2526C2-11",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Cohesion is maximum in",
+   "o": [
+    "solids",
+    "liquids",
+    "gases",
+    "same in all"
+   ],
+   "a": 0,
+   "e": "Cohesion is the attraction between like molecules. It is strongest in solids, where molecules are closest and held in fixed positions, and weakest in gases."
+  },
+  {
+   "id": "CA2526C2-12",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Calculate the pressure of water at a depth of 10 m. Take g as 10 m/s² and density of water as 1000 kg/m³.",
+   "o": [
+    "10000 Pa",
+    "100000 Pa",
+    "100 Pa",
+    "1000 Pa"
+   ],
+   "a": 1,
+   "e": "P = hρg = 10 × 1000 × 10 = 100 000 Pa (the pressure due to the water alone; add atmospheric pressure for the absolute pressure)."
+  },
+  {
+   "id": "CA2526C2-14",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "A gas at 1.2 × 10⁵ Pa occupies 0.020 m³. It is compressed isothermally to 0.010 m³. What is the final pressure?",
+   "o": [
+    "1.2 × 10⁵ Pa",
+    "1.8 × 10⁵ Pa",
+    "2.4 × 10⁵ Pa",
+    "3.6 × 10⁵ Pa"
+   ],
+   "a": 2,
+   "e": "Boyle's law: halving the volume doubles the pressure: 2.4 × 10⁵ Pa."
   }
  ]
 }
