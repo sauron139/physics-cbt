@@ -1,148 +1,931 @@
 {
-  "version": "2026-12-12",
-  "courses": [
-    {"id": "PHY101", "title": "PHY 101", "subtitle": "General Physics I: Mechanics", "color": "#B45309"},
-    {"id": "PHY103", "title": "PHY 103", "subtitle": "General Physics III: Heat & Properties of Matter", "color": "#C2410C"},
-    {"id": "WAVES", "title": "Waves & Optics", "subtitle": "Bonus: from the same exam papers", "color": "#1D4ED8"}
-  ],
-  "questions": [
-    {"id": "F2324-20", "course": "PHY101", "topic": "Kinematics", "src": "2023/24 Foundation Physics exam, Q20",
-     "q": "A man walks for some time with velocity v due east. Then he walks for the same time with velocity v due north. The average velocity of the man is",
-     "o": ["2v", "√2 v", "v", "v/√2"], "a": 3,
-     "e": "Let each leg take time t. Displacement = √((vt)² + (vt)²) = √2 vt, at 45° north of east. Total time = 2t. Average velocity = displacement ÷ time = √2 vt / 2t = v/√2."},
-    {"id": "F2324-21", "course": "PHY101", "topic": "Kinematics", "src": "2023/24 Foundation Physics exam, Q21",
-     "q": "When a moving particle returns to its initial point,",
-     "o": ["displacement is not zero", "distance is zero", "displacement is zero", "both distance and displacement will be zero"], "a": 2,
-     "e": "Displacement is the straight-line change in position from start to finish. Back at the start, it is zero. The distance travelled (the path length) is not zero."},
-    {"id": "F2324-22", "course": "PHY101", "topic": "Kinematics", "src": "2023/24 Foundation Physics exam, Q22",
-     "q": "A car starts from rest with acceleration 4 ms<sup>−2</sup>. What is the speed of the car during the first 5 seconds?",
-     "o": ["40 ms<sup>−1</sup>", "20 ms<sup>−1</sup>", "25 ms<sup>−1</sup>", "100 ms<sup>−1</sup>"], "a": 1,
-     "e": "v = u + at = 0 + (4 ms⁻²)(5 s) = 20 ms⁻¹."},
-    {"id": "F2324-23", "course": "PHY101", "topic": "Motion under gravity", "src": "2023/24 Foundation Physics exam, Q23",
-     "q": "A ball is thrown vertically upwards. It has a speed of 10 m/s when it has reached half of its maximum height. How high does the ball rise? [Take g = 10 m/s²]",
-     "o": ["5 m", "15 m", "10 m", "20 m"], "a": 2,
-     "e": "From the halfway point to the top, the ball rises H/2 and its speed drops from 10 m/s to 0. So 0 = 10² − 2g(H/2), giving 100 = 10H, so H = 10 m."},
-    {"id": "F2324-24", "course": "PHY101", "topic": "Newton's laws & momentum", "src": "2023/24 Foundation Physics exam, Q24",
-     "q": "Conservation of linear momentum is a combination of",
-     "o": ["Newton's second law and third law", "Newton's second law and first law", "Newton's first law and third law", "Newton's second law and impulse force"], "a": 0,
-     "e": "During a collision, the third law says the two bodies push on each other with equal and opposite forces for the same time. The second law turns each force × time into a change of momentum. Equal and opposite changes mean the total momentum stays the same."},
-    {"id": "F2324-25", "course": "PHY101", "topic": "Rigid bodies", "src": "2023/24 Foundation Physics exam, Q25",
-     "q": "Which of the following retain their relative positions even when they move under the action of an external force?",
-     "o": ["Rotation body", "Stationary body", "Rigid body", "A body in equilibrium"], "a": 2,
-     "e": "A rigid body is one whose particles keep the same distances from each other (it does not deform), whatever forces act on it."},
-    {"id": "F2324-26", "course": "PHY101", "topic": "Newton's laws & momentum", "src": "2023/24 Foundation Physics exam, Q26",
-     "q": "The total momentum of two (equal) objects moving with the same speed but in opposite directions, upon collision, is ________.",
-     "o": ["increased", "decreased", "zero", "infinite"], "a": 2,
-     "e": "Momentum is a vector. Equal masses with equal speeds in opposite directions have momenta +mv and −mv, which add to zero, and momentum is conserved in the collision. (The paper does not say the masses are equal; the expected answer assumes it.)"},
-    {"id": "F2324-28", "course": "PHY101", "topic": "Newton's laws & momentum", "src": "2023/24 Foundation Physics exam, Q28",
-     "q": "A shell of mass M is moving with a velocity V. It explodes into two parts, and one of the parts, of mass m, is left stationary. What will be the velocity of the other part?",
-     "o": ["MV / (M − m)", "MV / (M + m)", "mV / (M − m)", "mV / (M + m)"], "a": 0,
-     "e": "Momentum before = MV. After: m × 0 + (M − m)v. Setting them equal: v = MV / (M − m)."},
-    {"id": "F2324-29", "course": "PHY101", "topic": "Work, energy & power", "src": "2023/24 Foundation Physics exam, Q29",
-     "q": "A 1200-kg car moving on a horizontal surface has speed v = 85 km/h when it strikes a horizontal coiled spring and is brought to rest in a distance of 2.2 m. What is the spring stiffness constant of the spring?",
-     "o": ["2.5 × 10³ N/m", "8.3 × 10⁴ N/m", "6.1 × 10⁴ N/m", "1.4 × 10⁵ N/m"], "a": 3,
-     "e": "v = 85 ÷ 3.6 = 23.6 m/s. All the kinetic energy goes into the spring: ½mv² = ½kx², so k = mv²/x² = 1200 × 23.6² ÷ 2.2² ≈ 1.4 × 10⁵ N/m."},
-    {"id": "F2324-30", "course": "PHY101", "topic": "Work, energy & power", "src": "2023/24 Foundation Physics exam, Q30",
-     "q": "A bicyclist coasts down a 6.0° hill at a steady speed of 4.0 m/s. Assuming a total mass of 75 kg (bicycle plus rider), what must be the cyclist's power output to climb the same hill at the same speed?",
-     "o": ["110 W", "550 W", "610 W", "720 W"], "a": 2,
-     "e": "Coasting down at steady speed means resistance = mg sin θ. Climbing at the same speed, the cyclist must beat both gravity and the same resistance: F = 2mg sin θ = 2 × 75 × 9.8 × sin 6° ≈ 154 N. Power = Fv = 154 × 4.0 ≈ 610 W."},
-    {"id": "F2324-31", "course": "PHY101", "topic": "Work, energy & power", "src": "2023/24 Foundation Physics exam, Q31",
-     "q": "In which category do potential and kinetic energy fall?",
-     "o": ["Mechanical", "Electrical", "Usual", "Useful"], "a": 0,
-     "e": "Mechanical energy = kinetic energy + potential energy."},
-    {"id": "F2324-32", "course": "PHY101", "topic": "Centre of mass", "src": "2023/24 Foundation Physics exam, Q32",
-     "q": "Find the centre of mass of the three-mass system shown below relative to the 1.00 kg mass.", "fig": "figs/q32.png",
-     "o": ["2.09 m", "1.96 m", "1.01 m", "0.44 m"], "a": 3,
-     "e": "Put the 1.00 kg mass at x = 0, so the 1.50 kg is at 0.50 m and the 1.10 kg at 0.75 m. x̄ = (1.00×0 + 1.50×0.50 + 1.10×0.75) ÷ (1.00 + 1.50 + 1.10) = 1.575 ÷ 3.60 ≈ 0.44 m."},
-    {"id": "F2324-37", "course": "PHY101", "topic": "Machines", "src": "2023/24 Foundation Physics exam, Q37",
-     "q": "1200 J of work is required by a machine to raise a load of 250 N through a vertical distance of 3 m. Find the efficiency of the machine.",
-     "o": ["62.5%", "70.5%", "80.5%", "69.5%"], "a": 0,
-     "e": "Useful work out = 250 N × 3 m = 750 J. Efficiency = 750 ÷ 1200 × 100% = 62.5%."},
-    {"id": "F2324-40", "course": "PHY101", "topic": "Newton's laws & momentum", "src": "2023/24 Foundation Physics exam, Q40",
-     "q": "Two objects of masses m<sub>1</sub> and m<sub>2</sub> fall from the heights h<sub>1</sub> and h<sub>2</sub> respectively. The ratio of the magnitude of their momenta when they hit the ground is",
-     "o": ["√(h<sub>1</sub>/h<sub>2</sub>)", "√(m<sub>1</sub>h<sub>1</sub> / m<sub>2</sub>h<sub>2</sub>)", "(m<sub>1</sub>/m<sub>2</sub>) √(h<sub>1</sub>/h<sub>2</sub>)", "m<sub>1</sub>/m<sub>2</sub>"], "a": 2,
-     "e": "Each lands with speed v = √(2gh), so p = m√(2gh). Ratio p₁/p₂ = (m₁/m₂)√(h₁/h₂)."},
-
-    {"id": "F2324-08", "course": "PHY103", "topic": "Thermodynamics", "src": "2023/24 Foundation Physics exam, Q8",
-     "q": "The process in which no heat enters or leaves the system is termed as",
-     "o": ["isochoric", "isobaric", "adiabatic", "radiation"], "a": 2,
-     "e": "Adiabatic means Q = 0. (Isochoric = constant volume, isobaric = constant pressure.)"},
-    {"id": "F2324-33", "course": "PHY103", "topic": "Fluids", "src": "2023/24 Foundation Physics exam, Q33",
-     "q": "Pressure applied to an enclosed fluid is transmitted undiminished to every portion of the fluid and the walls of the containing vessel. This is the statement of",
-     "o": ["Stokes' law", "Archimedes' principle", "Pascal's law", "Bernoulli's principle"], "a": 2,
-     "e": "This is Pascal's principle. It is the idea behind hydraulic presses and car brakes."},
-    {"id": "F2324-34", "course": "PHY103", "topic": "Fluids", "src": "2023/24 Foundation Physics exam, Q34",
-     "q": "You discovered that the speed of water in a hose increased from 1.96 m/s to 25.5 m/s going from the hose to the nozzle. Calculate the pressure in the hose, given that the absolute pressure in the nozzle is 1.01 × 10⁵ N/m² (atmospheric, as it must be) and assuming level, frictionless flow.",
-     "o": ["4.24 × 10⁵ Nm<sup>−2</sup>", "8.71 × 10⁵ Nm<sup>−2</sup>", "5.32 × 10⁵ Nm<sup>−2</sup>", "9.11 × 10⁵ Nm<sup>−2</sup>"], "a": 0,
-     "e": "Bernoulli on a level pipe: P₁ = P₂ + ½ρ(v₂² − v₁²) = 1.01 × 10⁵ + ½ × 1000 × (25.5² − 1.96²) = 1.01 × 10⁵ + 3.23 × 10⁵ ≈ 4.24 × 10⁵ N/m²."},
-    {"id": "F2324-35", "course": "PHY103", "topic": "Fluids", "src": "2023/24 Foundation Physics exam, Q35",
-     "q": "Two pipes of diameter 4 cm and 8 cm are connected with the main supply line. The velocity of flow of water in the 8 cm diameter pipe is ........ times that of the 4 cm diameter pipe.",
-     "o": ["4", "1/4", "2", "1/2"], "a": 1,
-     "e": "Continuity: A₁v₁ = A₂v₂, and area ∝ d². Doubling the diameter makes the area 4 times bigger, so the speed is 1/4."},
-    {"id": "F2324-36", "course": "PHY103", "topic": "Elasticity", "src": "2023/24 Foundation Physics exam, Q36",
-     "q": "A substance breaks down by a stress of 2 × 10⁶ N/m². If the density of the material of the wire is 5 × 10⁴ kg/m³, calculate the length of the wire of the substance which will break under its own weight when suspended vertically.",
-     "o": ["16 m", "12 m", "8 m", "4 m"], "a": 3,
-     "e": "At the top, stress = weight ÷ area = (ρALg) ÷ A = ρLg. It breaks when ρLg = breaking stress, so L = 2 × 10⁶ ÷ (5 × 10⁴ × 10) = 4 m."},
-    {"id": "F2324-38", "course": "PHY103", "topic": "Fluids", "src": "2023/24 Foundation Physics exam, Q38",
-     "q": "Water and oil are poured into a tube, open at both ends. They come to equilibrium as shown in the figure below. What is the density of the oil? Take density of water as 1 g/cm³.", "fig": "figs/q38.png",
-     "o": ["1200 kgm<sup>−3</sup>", "1650 kgm<sup>−3</sup>", "683 kgm<sup>−3</sup>", "288 kgm<sup>−3</sup>"], "a": 2,
-     "e": "Pressures at level a and b are equal. Oil column = 27.2 cm; water column above b = 27.2 − 8.62 = 18.58 cm. ρ_oil × 27.2 = 1.00 × 18.58, so ρ_oil = 0.683 g/cm³ = 683 kg/m³."},
-    {"id": "F2324-39", "course": "PHY103", "topic": "Fluids", "src": "2023/24 Foundation Physics exam, Q39",
-     "q": "A geologist finds that a Moon rock whose mass is 9.28 kg has an apparent mass of 6.18 kg when submerged in water. What is the density of the rock? Take density of water as 1 g/cm³.",
-     "o": ["5600 kgm<sup>−3</sup>", "3200 kgm<sup>−3</sup>", "2990 kgm<sup>−3</sup>", "1435 kgm<sup>−3</sup>"], "a": 2,
-     "e": "Mass of water displaced = 9.28 − 6.18 = 3.10 kg, so the rock's volume = 3.10 × 10⁻³ m³. Density = 9.28 ÷ 3.10 × 10⁻³ ≈ 2990 kg/m³."},
-
-    {"id": "F2324-01", "course": "WAVES", "topic": "Reflection", "src": "2023/24 Foundation Physics exam, Q1", "fixed": true,
-     "q": "Assuming you were standing 3 m in front of a plane mirror. You can see yourself just from the top of your head to your waist, where the bottom of the mirror cuts off the rest of your image. If you walk one step towards the mirror, what image would be formed?",
-     "o": ["You will not be able to see any more of your image.", "You will not be able to see more of your image, below your waist.", "You will see less of your image with the cutoff rising to be above your waist.", "None of the above."], "a": 1,
-     "e": "How much of yourself you see in a plane mirror depends only on the mirror's size and height, not on your distance. Stepping closer changes nothing: the cut-off stays at your waist."},
-    {"id": "F2324-02", "course": "WAVES", "topic": "Reflection", "src": "2023/24 Foundation Physics exam, Q2",
-     "q": "When the reflection of an object is seen in a flat mirror, the image exhibits the following properties.",
-     "o": ["Real and upright", "Real and inverted", "Virtual and upright", "Virtual and inverted"], "a": 2,
-     "e": "A plane mirror gives a virtual, upright image, the same size as the object and as far behind the mirror as the object is in front."},
-    {"id": "F2324-03", "course": "WAVES", "topic": "Refraction", "src": "2023/24 Foundation Physics exam, Q3", "fig": "figs/q03.png",
-     "q": "Parallel light rays propagate across interfaces from one medium to another as shown in the diagram. What can you infer about the relative sizes of the indices of the respective media?",
-     "o": ["n<sub>1</sub> &gt; n<sub>2</sub> &gt; n<sub>3</sub>", "n<sub>3</sub> &gt; n<sub>2</sub> &gt; n<sub>1</sub>", "n<sub>2</sub> &gt; n<sub>3</sub> &gt; n<sub>1</sub>", "n<sub>2</sub> &gt; n<sub>1</sub> &gt; n<sub>3</sub>"], "a": 3,
-     "e": "The ray bends towards the normal going from 1 into 2, so n₂ > n₁. It bends away from the normal going into 3, and ends up flatter than it was in 1, so n₃ is the smallest. Order: n₂ > n₁ > n₃."},
-    {"id": "F2324-04", "course": "WAVES", "topic": "Waves", "src": "2023/24 Foundation Physics exam, Q4", "fixed": true,
-     "q": "Consider a wave travelling down a cord and the transverse motion of a small piece of the cord. Which of the following statements is true?",
-     "o": ["The speed of the wave must be the same as the speed of a small piece of the cord.", "The frequency of the wave must be the same as the frequency of a small piece of the cord.", "The amplitude of the wave must be the same as the amplitude of a small piece of the cord.", "Both (B) and (C) are true."], "a": 3,
-     "e": "Each piece of cord oscillates up and down with the wave's frequency and the wave's amplitude. Its speed is different from the wave speed: the piece moves sideways while the wave travels along the cord."},
-    {"id": "F2324-05", "course": "WAVES", "topic": "Sound", "src": "2023/24 Foundation Physics exam, Q5",
-     "q": "A sound wave of amplitude 0.20 mm has an intensity of 3.0 W/m². What will be the intensity of a sound wave of the same frequency when the amplitude is doubled to 0.40 mm?",
-     "o": ["4.2 W/m²", "6.0 W/m²", "9.0 W/m²", "12 W/m²"], "a": 3,
-     "e": "Intensity ∝ amplitude². Doubling the amplitude multiplies the intensity by 4: 4 × 3.0 = 12 W/m²."},
-    {"id": "F2324-06", "course": "WAVES", "topic": "Vibrating strings", "src": "2023/24 Foundation Physics exam, Q6",
-     "q": "Given the fundamental mode frequency of a transverse vibration of a stretched wire 1 m long to be approximately 250 Hz. If the wire is shortened to 0.4 m at the same tension, the new fundamental frequency of the stretched wire is",
-     "o": ["102 Hz", "162 Hz", "312 Hz", "640 Hz"], "a": 3,
-     "e": "f = v/2L, and v is unchanged at the same tension, so f ∝ 1/L. New f = 250 × (1 ÷ 0.4) = 625 Hz. The closest option is 640 Hz (the question says 'approximately')."},
-    {"id": "F2324-07", "course": "WAVES", "topic": "Waves", "src": "2023/24 Foundation Physics exam, Q7", "fig": "figs/q07.png",
-     "q": "Determine the number of wavelengths which is equal to the horizontal distance between points C and K on the rope in the figure.",
-     "o": ["1 wavelength", "2.5 wavelengths", "3.5 wavelengths", "4 wavelengths"], "a": 2,
-     "e": "C is where the rope crosses the middle going up, just after trough B. K is where it crosses the middle going down, just after crest J. Count the crests between them: 3 full wavelengths, plus half a wavelength from 'going up' to 'going down'. Total: 3.5 wavelengths."},
-    {"id": "F2324-09", "course": "WAVES", "topic": "Mirrors", "src": "2023/24 Foundation Physics exam, Q9",
-     "q": "An object is placed in front of a concave mirror with a 25.0 cm radius of curvature. An image twice the size of the object is formed. At what distance is the object from the mirror?",
-     "o": ["12.5 cm", "50.0 cm", "18.75 cm", "25.0 cm"], "a": 2,
-     "e": "f = R/2 = 12.5 cm. For a real image twice the size, v = 2u. 1/u + 1/(2u) = 1/12.5, so 3/(2u) = 1/12.5 and u = 18.75 cm. (A virtual image would give u = 6.25 cm, which is not an option.)"},
-    {"id": "F2324-10", "course": "WAVES", "topic": "The eye & lenses", "src": "2023/24 Foundation Physics exam, Q10",
-     "q": "A boy cannot focus on objects closer to his eyes than 2.5 cm. What refractive power should his corrective lenses have?",
-     "o": ["0.4 D", "−2.5 D", "−36.0 D", "40.0 D"], "a": 2,
-     "e": "The lens must take an object at the normal near point (25 cm) and form an image at his near point. As printed, with near point 2.5 cm: P = 1/0.25 − 1/0.025 = 4 − 40 = −36 D. (The numbers look odd. A real near-point problem would usually say 2.5 m, which gives +3.6 D, not an option. Go with the paper's figure.)"},
-    {"id": "F2324-11", "course": "WAVES", "topic": "Superposition", "src": "2023/24 Foundation Physics exam, Q11",
-     "q": "A wave with amplitude of 23.0 cm approaches another wave with amplitude of 11.0 cm. When the two positive wave pulses constructively interfere with one another, what will be the resulting amplitude of the wave?",
-     "o": ["0.00 cm", "23.0 cm", "12.0 cm", "34.0 cm"], "a": 3,
-     "e": "Constructive interference: the amplitudes add. 23.0 + 11.0 = 34.0 cm."},
-    {"id": "F2324-12", "course": "WAVES", "topic": "Wave properties", "src": "2023/24 Foundation Physics exam, Q12",
-     "q": "A helicopter pilot notices waves that strike a small island are bending around the back of the island. This property of a wave is called ________.",
-     "o": ["diffraction", "refraction", "interference", "destructive interference"], "a": 0,
-     "e": "Diffraction is the spreading or bending of waves around obstacles and through gaps."},
-    {"id": "F2324-13", "course": "WAVES", "topic": "Sound", "src": "2023/24 Foundation Physics exam, Q13",
-     "q": "The sound waves of frequency more than 20 kHz are termed as",
-     "o": ["supersonic", "audible", "infrasonic", "ultrasonic"], "a": 3,
-     "e": "Human hearing is about 20 Hz to 20 kHz. Above 20 kHz is ultrasonic; below 20 Hz is infrasonic. ('Supersonic' means faster than the speed of sound.)"},
-    {"id": "F2324-14", "course": "WAVES", "topic": "Sound", "src": "2023/24 Foundation Physics exam, Q14",
-     "q": "Pitch of a note depends upon:",
-     "o": ["frequency", "intensity", "amplitude", "none of the above"], "a": 0,
-     "e": "Pitch depends on frequency. Loudness depends on intensity (amplitude), and quality (timbre) on the overtones present."}
-  ]
+ "version": "2026-12-12b",
+ "courses": [
+  {
+   "id": "PHY101",
+   "title": "PHY 101",
+   "subtitle": "General Physics I: Mechanics",
+   "color": "#B45309"
+  },
+  {
+   "id": "PHY103",
+   "title": "PHY 103",
+   "subtitle": "General Physics III: Heat & Properties of Matter",
+   "color": "#C2410C"
+  },
+  {
+   "id": "WAVES",
+   "title": "Waves & Optics",
+   "subtitle": "Bonus: from the same exam papers",
+   "color": "#1D4ED8"
+  }
+ ],
+ "questions": [
+  {
+   "id": "F2324-20",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "2023/24 Foundation Physics exam, Q20",
+   "q": "A man walks for some time with velocity v due east. Then he walks for the same time with velocity v due north. The average velocity of the man is",
+   "o": [
+    "2v",
+    "√2 v",
+    "v",
+    "v/√2"
+   ],
+   "a": 3,
+   "e": "Let each leg take time t. Displacement = √((vt)² + (vt)²) = √2 vt, at 45° north of east. Total time = 2t. Average velocity = displacement ÷ time = √2 vt / 2t = v/√2."
+  },
+  {
+   "id": "F2324-21",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "2023/24 Foundation Physics exam, Q21",
+   "q": "When a moving particle returns to its initial point,",
+   "o": [
+    "displacement is not zero",
+    "distance is zero",
+    "displacement is zero",
+    "both distance and displacement will be zero"
+   ],
+   "a": 2,
+   "e": "Displacement is the straight-line change in position from start to finish. Back at the start, it is zero. The distance travelled (the path length) is not zero."
+  },
+  {
+   "id": "F2324-22",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "2023/24 Foundation Physics exam, Q22",
+   "q": "A car starts from rest with acceleration 4 ms<sup>−2</sup>. What is the speed of the car during the first 5 seconds?",
+   "o": [
+    "40 ms<sup>−1</sup>",
+    "20 ms<sup>−1</sup>",
+    "25 ms<sup>−1</sup>",
+    "100 ms<sup>−1</sup>"
+   ],
+   "a": 1,
+   "e": "v = u + at = 0 + (4 ms⁻²)(5 s) = 20 ms⁻¹."
+  },
+  {
+   "id": "F2324-23",
+   "course": "PHY101",
+   "topic": "Motion under gravity",
+   "src": "2023/24 Foundation Physics exam, Q23",
+   "q": "A ball is thrown vertically upwards. It has a speed of 10 m/s when it has reached half of its maximum height. How high does the ball rise? [Take g = 10 m/s²]",
+   "o": [
+    "5 m",
+    "15 m",
+    "10 m",
+    "20 m"
+   ],
+   "a": 2,
+   "e": "From the halfway point to the top, the ball rises H/2 and its speed drops from 10 m/s to 0. So 0 = 10² − 2g(H/2), giving 100 = 10H, so H = 10 m."
+  },
+  {
+   "id": "F2324-24",
+   "course": "PHY101",
+   "topic": "Newton's laws & momentum",
+   "src": "2023/24 Foundation Physics exam, Q24",
+   "q": "Conservation of linear momentum is a combination of",
+   "o": [
+    "Newton's second law and third law",
+    "Newton's second law and first law",
+    "Newton's first law and third law",
+    "Newton's second law and impulse force"
+   ],
+   "a": 0,
+   "e": "During a collision, the third law says the two bodies push on each other with equal and opposite forces for the same time. The second law turns each force × time into a change of momentum. Equal and opposite changes mean the total momentum stays the same."
+  },
+  {
+   "id": "F2324-25",
+   "course": "PHY101",
+   "topic": "Rigid bodies",
+   "src": "2023/24 Foundation Physics exam, Q25",
+   "q": "Which of the following retain their relative positions even when they move under the action of an external force?",
+   "o": [
+    "Rotation body",
+    "Stationary body",
+    "Rigid body",
+    "A body in equilibrium"
+   ],
+   "a": 2,
+   "e": "A rigid body is one whose particles keep the same distances from each other (it does not deform), whatever forces act on it."
+  },
+  {
+   "id": "F2324-26",
+   "course": "PHY101",
+   "topic": "Newton's laws & momentum",
+   "src": "2023/24 Foundation Physics exam, Q26",
+   "q": "The total momentum of two (equal) objects moving with the same speed but in opposite directions, upon collision, is ________.",
+   "o": [
+    "increased",
+    "decreased",
+    "zero",
+    "infinite"
+   ],
+   "a": 2,
+   "e": "Momentum is a vector. Equal masses with equal speeds in opposite directions have momenta +mv and −mv, which add to zero, and momentum is conserved in the collision. (The paper does not say the masses are equal; the expected answer assumes it.)"
+  },
+  {
+   "id": "F2324-28",
+   "course": "PHY101",
+   "topic": "Newton's laws & momentum",
+   "src": "2023/24 Foundation Physics exam, Q28",
+   "q": "A shell of mass M is moving with a velocity V. It explodes into two parts, and one of the parts, of mass m, is left stationary. What will be the velocity of the other part?",
+   "o": [
+    "MV / (M − m)",
+    "MV / (M + m)",
+    "mV / (M − m)",
+    "mV / (M + m)"
+   ],
+   "a": 0,
+   "e": "Momentum before = MV. After: m × 0 + (M − m)v. Setting them equal: v = MV / (M − m)."
+  },
+  {
+   "id": "F2324-29",
+   "course": "PHY101",
+   "topic": "Work, energy & power",
+   "src": "2023/24 Foundation Physics exam, Q29",
+   "q": "A 1200-kg car moving on a horizontal surface has speed v = 85 km/h when it strikes a horizontal coiled spring and is brought to rest in a distance of 2.2 m. What is the spring stiffness constant of the spring?",
+   "o": [
+    "2.5 × 10³ N/m",
+    "8.3 × 10⁴ N/m",
+    "6.1 × 10⁴ N/m",
+    "1.4 × 10⁵ N/m"
+   ],
+   "a": 3,
+   "e": "v = 85 ÷ 3.6 = 23.6 m/s. All the kinetic energy goes into the spring: ½mv² = ½kx², so k = mv²/x² = 1200 × 23.6² ÷ 2.2² ≈ 1.4 × 10⁵ N/m."
+  },
+  {
+   "id": "F2324-30",
+   "course": "PHY101",
+   "topic": "Work, energy & power",
+   "src": "2023/24 Foundation Physics exam, Q30",
+   "q": "A bicyclist coasts down a 6.0° hill at a steady speed of 4.0 m/s. Assuming a total mass of 75 kg (bicycle plus rider), what must be the cyclist's power output to climb the same hill at the same speed?",
+   "o": [
+    "110 W",
+    "550 W",
+    "610 W",
+    "720 W"
+   ],
+   "a": 2,
+   "e": "Coasting down at steady speed means resistance = mg sin θ. Climbing at the same speed, the cyclist must beat both gravity and the same resistance: F = 2mg sin θ = 2 × 75 × 9.8 × sin 6° ≈ 154 N. Power = Fv = 154 × 4.0 ≈ 610 W."
+  },
+  {
+   "id": "F2324-31",
+   "course": "PHY101",
+   "topic": "Work, energy & power",
+   "src": "2023/24 Foundation Physics exam, Q31",
+   "q": "In which category do potential and kinetic energy fall?",
+   "o": [
+    "Mechanical",
+    "Electrical",
+    "Usual",
+    "Useful"
+   ],
+   "a": 0,
+   "e": "Mechanical energy = kinetic energy + potential energy."
+  },
+  {
+   "id": "F2324-32",
+   "course": "PHY101",
+   "topic": "Centre of mass",
+   "src": "2023/24 Foundation Physics exam, Q32",
+   "q": "Find the centre of mass of the three-mass system shown below relative to the 1.00 kg mass.",
+   "fig": "figs/q32.png",
+   "o": [
+    "2.09 m",
+    "1.96 m",
+    "1.01 m",
+    "0.44 m"
+   ],
+   "a": 3,
+   "e": "Put the 1.00 kg mass at x = 0, so the 1.50 kg is at 0.50 m and the 1.10 kg at 0.75 m. x̄ = (1.00×0 + 1.50×0.50 + 1.10×0.75) ÷ (1.00 + 1.50 + 1.10) = 1.575 ÷ 3.60 ≈ 0.44 m."
+  },
+  {
+   "id": "F2324-37",
+   "course": "PHY101",
+   "topic": "Machines",
+   "src": "2023/24 Foundation Physics exam, Q37",
+   "q": "1200 J of work is required by a machine to raise a load of 250 N through a vertical distance of 3 m. Find the efficiency of the machine.",
+   "o": [
+    "62.5%",
+    "70.5%",
+    "80.5%",
+    "69.5%"
+   ],
+   "a": 0,
+   "e": "Useful work out = 250 N × 3 m = 750 J. Efficiency = 750 ÷ 1200 × 100% = 62.5%."
+  },
+  {
+   "id": "F2324-40",
+   "course": "PHY101",
+   "topic": "Newton's laws & momentum",
+   "src": "2023/24 Foundation Physics exam, Q40",
+   "q": "Two objects of masses m<sub>1</sub> and m<sub>2</sub> fall from the heights h<sub>1</sub> and h<sub>2</sub> respectively. The ratio of the magnitude of their momenta when they hit the ground is",
+   "o": [
+    "√(h<sub>1</sub>/h<sub>2</sub>)",
+    "√(m<sub>1</sub>h<sub>1</sub> / m<sub>2</sub>h<sub>2</sub>)",
+    "(m<sub>1</sub>/m<sub>2</sub>) √(h<sub>1</sub>/h<sub>2</sub>)",
+    "m<sub>1</sub>/m<sub>2</sub>"
+   ],
+   "a": 2,
+   "e": "Each lands with speed v = √(2gh), so p = m√(2gh). Ratio p₁/p₂ = (m₁/m₂)√(h₁/h₂)."
+  },
+  {
+   "id": "F2324-08",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "2023/24 Foundation Physics exam, Q8",
+   "q": "The process in which no heat enters or leaves the system is termed as",
+   "o": [
+    "isochoric",
+    "isobaric",
+    "adiabatic",
+    "radiation"
+   ],
+   "a": 2,
+   "e": "Adiabatic means Q = 0. (Isochoric = constant volume, isobaric = constant pressure.)"
+  },
+  {
+   "id": "F2324-33",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2023/24 Foundation Physics exam, Q33",
+   "q": "Pressure applied to an enclosed fluid is transmitted undiminished to every portion of the fluid and the walls of the containing vessel. This is the statement of",
+   "o": [
+    "Stokes' law",
+    "Archimedes' principle",
+    "Pascal's law",
+    "Bernoulli's principle"
+   ],
+   "a": 2,
+   "e": "This is Pascal's principle. It is the idea behind hydraulic presses and car brakes."
+  },
+  {
+   "id": "F2324-34",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2023/24 Foundation Physics exam, Q34",
+   "q": "You discovered that the speed of water in a hose increased from 1.96 m/s to 25.5 m/s going from the hose to the nozzle. Calculate the pressure in the hose, given that the absolute pressure in the nozzle is 1.01 × 10⁵ N/m² (atmospheric, as it must be) and assuming level, frictionless flow.",
+   "o": [
+    "4.24 × 10⁵ Nm<sup>−2</sup>",
+    "8.71 × 10⁵ Nm<sup>−2</sup>",
+    "5.32 × 10⁵ Nm<sup>−2</sup>",
+    "9.11 × 10⁵ Nm<sup>−2</sup>"
+   ],
+   "a": 0,
+   "e": "Bernoulli on a level pipe: P₁ = P₂ + ½ρ(v₂² − v₁²) = 1.01 × 10⁵ + ½ × 1000 × (25.5² − 1.96²) = 1.01 × 10⁵ + 3.23 × 10⁵ ≈ 4.24 × 10⁵ N/m²."
+  },
+  {
+   "id": "F2324-35",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2023/24 Foundation Physics exam, Q35",
+   "q": "Two pipes of diameter 4 cm and 8 cm are connected with the main supply line. The velocity of flow of water in the 8 cm diameter pipe is ........ times that of the 4 cm diameter pipe.",
+   "o": [
+    "4",
+    "1/4",
+    "2",
+    "1/2"
+   ],
+   "a": 1,
+   "e": "Continuity: A₁v₁ = A₂v₂, and area ∝ d². Doubling the diameter makes the area 4 times bigger, so the speed is 1/4."
+  },
+  {
+   "id": "F2324-36",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2023/24 Foundation Physics exam, Q36",
+   "q": "A substance breaks down by a stress of 2 × 10⁶ N/m². If the density of the material of the wire is 5 × 10⁴ kg/m³, calculate the length of the wire of the substance which will break under its own weight when suspended vertically.",
+   "o": [
+    "16 m",
+    "12 m",
+    "8 m",
+    "4 m"
+   ],
+   "a": 3,
+   "e": "At the top, stress = weight ÷ area = (ρALg) ÷ A = ρLg. It breaks when ρLg = breaking stress, so L = 2 × 10⁶ ÷ (5 × 10⁴ × 10) = 4 m."
+  },
+  {
+   "id": "F2324-38",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2023/24 Foundation Physics exam, Q38",
+   "q": "Water and oil are poured into a tube, open at both ends. They come to equilibrium as shown in the figure below. What is the density of the oil? Take density of water as 1 g/cm³.",
+   "fig": "figs/q38.png",
+   "o": [
+    "1200 kgm<sup>−3</sup>",
+    "1650 kgm<sup>−3</sup>",
+    "683 kgm<sup>−3</sup>",
+    "288 kgm<sup>−3</sup>"
+   ],
+   "a": 2,
+   "e": "Pressures at level a and b are equal. Oil column = 27.2 cm; water column above b = 27.2 − 8.62 = 18.58 cm. ρ_oil × 27.2 = 1.00 × 18.58, so ρ_oil = 0.683 g/cm³ = 683 kg/m³."
+  },
+  {
+   "id": "F2324-39",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2023/24 Foundation Physics exam, Q39",
+   "q": "A geologist finds that a Moon rock whose mass is 9.28 kg has an apparent mass of 6.18 kg when submerged in water. What is the density of the rock? Take density of water as 1 g/cm³.",
+   "o": [
+    "5600 kgm<sup>−3</sup>",
+    "3200 kgm<sup>−3</sup>",
+    "2990 kgm<sup>−3</sup>",
+    "1435 kgm<sup>−3</sup>"
+   ],
+   "a": 2,
+   "e": "Mass of water displaced = 9.28 − 6.18 = 3.10 kg, so the rock's volume = 3.10 × 10⁻³ m³. Density = 9.28 ÷ 3.10 × 10⁻³ ≈ 2990 kg/m³."
+  },
+  {
+   "id": "F2324-01",
+   "course": "WAVES",
+   "topic": "Reflection",
+   "src": "2023/24 Foundation Physics exam, Q1",
+   "fixed": true,
+   "q": "Assuming you were standing 3 m in front of a plane mirror. You can see yourself just from the top of your head to your waist, where the bottom of the mirror cuts off the rest of your image. If you walk one step towards the mirror, what image would be formed?",
+   "o": [
+    "You will not be able to see any more of your image.",
+    "You will not be able to see more of your image, below your waist.",
+    "You will see less of your image with the cutoff rising to be above your waist.",
+    "None of the above."
+   ],
+   "a": 1,
+   "e": "How much of yourself you see in a plane mirror depends only on the mirror's size and height, not on your distance. Stepping closer changes nothing: the cut-off stays at your waist."
+  },
+  {
+   "id": "F2324-02",
+   "course": "WAVES",
+   "topic": "Reflection",
+   "src": "2023/24 Foundation Physics exam, Q2",
+   "q": "When the reflection of an object is seen in a flat mirror, the image exhibits the following properties.",
+   "o": [
+    "Real and upright",
+    "Real and inverted",
+    "Virtual and upright",
+    "Virtual and inverted"
+   ],
+   "a": 2,
+   "e": "A plane mirror gives a virtual, upright image, the same size as the object and as far behind the mirror as the object is in front."
+  },
+  {
+   "id": "F2324-03",
+   "course": "WAVES",
+   "topic": "Refraction",
+   "src": "2023/24 Foundation Physics exam, Q3",
+   "fig": "figs/q03.png",
+   "q": "Parallel light rays propagate across interfaces from one medium to another as shown in the diagram. What can you infer about the relative sizes of the indices of the respective media?",
+   "o": [
+    "n<sub>1</sub> &gt; n<sub>2</sub> &gt; n<sub>3</sub>",
+    "n<sub>3</sub> &gt; n<sub>2</sub> &gt; n<sub>1</sub>",
+    "n<sub>2</sub> &gt; n<sub>3</sub> &gt; n<sub>1</sub>",
+    "n<sub>2</sub> &gt; n<sub>1</sub> &gt; n<sub>3</sub>"
+   ],
+   "a": 3,
+   "e": "The ray bends towards the normal going from 1 into 2, so n₂ > n₁. It bends away from the normal going into 3, and ends up flatter than it was in 1, so n₃ is the smallest. Order: n₂ > n₁ > n₃."
+  },
+  {
+   "id": "F2324-04",
+   "course": "WAVES",
+   "topic": "Waves",
+   "src": "2023/24 Foundation Physics exam, Q4",
+   "fixed": true,
+   "q": "Consider a wave travelling down a cord and the transverse motion of a small piece of the cord. Which of the following statements is true?",
+   "o": [
+    "The speed of the wave must be the same as the speed of a small piece of the cord.",
+    "The frequency of the wave must be the same as the frequency of a small piece of the cord.",
+    "The amplitude of the wave must be the same as the amplitude of a small piece of the cord.",
+    "Both (B) and (C) are true."
+   ],
+   "a": 3,
+   "e": "Each piece of cord oscillates up and down with the wave's frequency and the wave's amplitude. Its speed is different from the wave speed: the piece moves sideways while the wave travels along the cord."
+  },
+  {
+   "id": "F2324-05",
+   "course": "WAVES",
+   "topic": "Sound",
+   "src": "2023/24 Foundation Physics exam, Q5",
+   "q": "A sound wave of amplitude 0.20 mm has an intensity of 3.0 W/m². What will be the intensity of a sound wave of the same frequency when the amplitude is doubled to 0.40 mm?",
+   "o": [
+    "4.2 W/m²",
+    "6.0 W/m²",
+    "9.0 W/m²",
+    "12 W/m²"
+   ],
+   "a": 3,
+   "e": "Intensity ∝ amplitude². Doubling the amplitude multiplies the intensity by 4: 4 × 3.0 = 12 W/m²."
+  },
+  {
+   "id": "F2324-06",
+   "course": "WAVES",
+   "topic": "Vibrating strings",
+   "src": "2023/24 Foundation Physics exam, Q6",
+   "q": "Given the fundamental mode frequency of a transverse vibration of a stretched wire 1 m long to be approximately 250 Hz. If the wire is shortened to 0.4 m at the same tension, the new fundamental frequency of the stretched wire is",
+   "o": [
+    "102 Hz",
+    "162 Hz",
+    "312 Hz",
+    "640 Hz"
+   ],
+   "a": 3,
+   "e": "f = v/2L, and v is unchanged at the same tension, so f ∝ 1/L. New f = 250 × (1 ÷ 0.4) = 625 Hz. The closest option is 640 Hz (the question says 'approximately')."
+  },
+  {
+   "id": "F2324-07",
+   "course": "WAVES",
+   "topic": "Waves",
+   "src": "2023/24 Foundation Physics exam, Q7",
+   "fig": "figs/q07.png",
+   "q": "Determine the number of wavelengths which is equal to the horizontal distance between points C and K on the rope in the figure.",
+   "o": [
+    "1 wavelength",
+    "2.5 wavelengths",
+    "3.5 wavelengths",
+    "4 wavelengths"
+   ],
+   "a": 2,
+   "e": "C is where the rope crosses the middle going up, just after trough B. K is where it crosses the middle going down, just after crest J. Count the crests between them: 3 full wavelengths, plus half a wavelength from 'going up' to 'going down'. Total: 3.5 wavelengths."
+  },
+  {
+   "id": "F2324-09",
+   "course": "WAVES",
+   "topic": "Mirrors",
+   "src": "2023/24 Foundation Physics exam, Q9",
+   "q": "An object is placed in front of a concave mirror with a 25.0 cm radius of curvature. An image twice the size of the object is formed. At what distance is the object from the mirror?",
+   "o": [
+    "12.5 cm",
+    "50.0 cm",
+    "18.75 cm",
+    "25.0 cm"
+   ],
+   "a": 2,
+   "e": "f = R/2 = 12.5 cm. For a real image twice the size, v = 2u. 1/u + 1/(2u) = 1/12.5, so 3/(2u) = 1/12.5 and u = 18.75 cm. (A virtual image would give u = 6.25 cm, which is not an option.)"
+  },
+  {
+   "id": "F2324-10",
+   "course": "WAVES",
+   "topic": "The eye & lenses",
+   "src": "2023/24 Foundation Physics exam, Q10",
+   "q": "A boy cannot focus on objects closer to his eyes than 2.5 cm. What refractive power should his corrective lenses have?",
+   "o": [
+    "0.4 D",
+    "−2.5 D",
+    "−36.0 D",
+    "40.0 D"
+   ],
+   "a": 2,
+   "e": "The lens must take an object at the normal near point (25 cm) and form an image at his near point. As printed, with near point 2.5 cm: P = 1/0.25 − 1/0.025 = 4 − 40 = −36 D. (The numbers look odd. A real near-point problem would usually say 2.5 m, which gives +3.6 D, not an option. Go with the paper's figure.)"
+  },
+  {
+   "id": "F2324-11",
+   "course": "WAVES",
+   "topic": "Superposition",
+   "src": "2023/24 Foundation Physics exam, Q11",
+   "q": "A wave with amplitude of 23.0 cm approaches another wave with amplitude of 11.0 cm. When the two positive wave pulses constructively interfere with one another, what will be the resulting amplitude of the wave?",
+   "o": [
+    "0.00 cm",
+    "23.0 cm",
+    "12.0 cm",
+    "34.0 cm"
+   ],
+   "a": 3,
+   "e": "Constructive interference: the amplitudes add. 23.0 + 11.0 = 34.0 cm."
+  },
+  {
+   "id": "F2324-12",
+   "course": "WAVES",
+   "topic": "Wave properties",
+   "src": "2023/24 Foundation Physics exam, Q12",
+   "q": "A helicopter pilot notices waves that strike a small island are bending around the back of the island. This property of a wave is called ________.",
+   "o": [
+    "diffraction",
+    "refraction",
+    "interference",
+    "destructive interference"
+   ],
+   "a": 0,
+   "e": "Diffraction is the spreading or bending of waves around obstacles and through gaps."
+  },
+  {
+   "id": "F2324-13",
+   "course": "WAVES",
+   "topic": "Sound",
+   "src": "2023/24 Foundation Physics exam, Q13",
+   "q": "The sound waves of frequency more than 20 kHz are termed as",
+   "o": [
+    "supersonic",
+    "audible",
+    "infrasonic",
+    "ultrasonic"
+   ],
+   "a": 3,
+   "e": "Human hearing is about 20 Hz to 20 kHz. Above 20 kHz is ultrasonic; below 20 Hz is infrasonic. ('Supersonic' means faster than the speed of sound.)"
+  },
+  {
+   "id": "F2324-14",
+   "course": "WAVES",
+   "topic": "Sound",
+   "src": "2023/24 Foundation Physics exam, Q14",
+   "q": "Pitch of a note depends upon:",
+   "o": [
+    "frequency",
+    "intensity",
+    "amplitude",
+    "none of the above"
+   ],
+   "a": 0,
+   "e": "Pitch depends on frequency. Loudness depends on intensity (amplitude), and quality (timbre) on the overtones present."
+  },
+  {
+   "id": "CA2526B-01",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "Two drops of a liquid are merged to form a single drop. In this process",
+   "o": [
+    "energy is absorbed",
+    "energy is released",
+    "energy remains constant",
+    "energy becomes half"
+   ],
+   "a": 1,
+   "e": "The single drop has less total surface area than the two drops. Surface energy = T × area, so surface energy falls and the difference is released (as heat)."
+  },
+  {
+   "id": "CA2526B-02",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "One mole of an ideal gas at 300 K occupies 0.024 m³. Using R = 8.31 J mol⁻¹ K⁻¹, calculate its pressure.",
+   "o": [
+    "8.31 × 10³ Pa",
+    "1.04 × 10⁵ Pa",
+    "2.49 × 10⁵ Pa",
+    "3.12 × 10⁵ Pa"
+   ],
+   "a": 1,
+   "e": "PV = nRT, so P = nRT/V = (1 × 8.31 × 300) ÷ 0.024 = 1.04 × 10⁵ Pa."
+  },
+  {
+   "id": "CA2526B-03",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "The Young modulus of elasticity of a material is 150 GPa and Poisson's ratio is 0.5. Find the bulk modulus.",
+   "o": [
+    "Zero",
+    "Infinity",
+    "0.5",
+    "1"
+   ],
+   "a": 1,
+   "e": "K = E ÷ 3(1 − 2σ). With σ = 0.5, the bracket is 1 − 1 = 0, so K = 150 GPa ÷ 0 → infinity (the material is incompressible)."
+  },
+  {
+   "id": "CA2526B-04",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "If a water jet exits a nozzle at 10 m/s and strikes a stationary wall normally, what is the force exerted on the wall per unit area, assuming the water flow rate is 0.05 kg/s?",
+   "o": [
+    "0.5 N",
+    "0.75 N",
+    "1.0 N",
+    "1.5 N"
+   ],
+   "a": 0,
+   "e": "Force = rate of change of momentum = (mass per second) × v = 0.05 kg/s × 10 m/s = 0.5 N. (The question says 'per unit area' but gives no area; the options are forces, so the intended answer is the force.)"
+  },
+  {
+   "id": "CA2526B-06",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "According to Charles's Law, if the absolute temperature of a gas is doubled at constant pressure, its volume will:",
+   "o": [
+    "Be halved",
+    "Double",
+    "Remain the same",
+    "Increase by a factor of 4"
+   ],
+   "a": 1,
+   "e": "At constant pressure, V ∝ T (in kelvin). Double T, double V."
+  },
+  {
+   "id": "CA2526B-07",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "37 °C is equal to:",
+   "o": [
+    "98.0 °F",
+    "97.6 °F",
+    "96.8 °F",
+    "98.6 °F"
+   ],
+   "a": 3,
+   "e": "F = (9/5)C + 32 = (9/5)(37) + 32 = 66.6 + 32 = 98.6 °F. (The original option D was printed as '98.6 °C', a typo.)"
+  },
+  {
+   "id": "CA2526B-09",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "If the temperature of a patient is 40 °C, what will be his temperature on the Fahrenheit scale?",
+   "o": [
+    "98 °F",
+    "108 °F",
+    "104 °F",
+    "106 °F"
+   ],
+   "a": 2,
+   "e": "F = (9/5)(40) + 32 = 72 + 32 = 104 °F."
+  },
+  {
+   "id": "CA2526B-10",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "A soap bubble has diameter 4 mm. (Surface tension = 2.8 × 10<sup>[?]</sup> N/m; atmospheric pressure = 1 × 10⁵ N/m².) Pressure inside the bubble is:",
+   "o": [
+    "5.0026 × 10⁵ N/m²",
+    "5.0026 × 10² N/m²",
+    "1.0056 × 10⁵ N/m²",
+    "1.0056 × 10² N/m²"
+   ],
+   "a": 2,
+   "e": "A soap bubble has two surfaces, so excess pressure = 4T/r, with r = 2 mm = 2 × 10⁻³ m. Inside pressure = atmospheric + 4T/r, which is just above 1 × 10⁵ N/m², so the answer is C. (With T = 2.8 × 10⁻¹ N/m, 4T/r = 560 Pa, giving exactly 1.0056 × 10⁵ N/m².)"
+  },
+  {
+   "id": "CA2526B-11",
+   "course": "PHY103",
+   "topic": "Gas laws",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "At which temperature does the volume of a gas reduce to zero?",
+   "o": [
+    "273 K",
+    "0 °C",
+    "273 °C",
+    "0 K"
+   ],
+   "a": 3,
+   "e": "Extending Charles's law back, the volume of an ideal gas would reach zero at absolute zero: 0 K (−273 °C)."
+  },
+  {
+   "id": "CA2526B-12",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "A hydraulic lift has a small piston of area 0.02 m² and a large piston of area 0.4 m². If a force of 100 N is applied to the small piston, what is the corresponding force on the large piston?",
+   "o": [
+    "500 N",
+    "1000 N",
+    "2000 N",
+    "200 N"
+   ],
+   "a": 2,
+   "e": "Pascal's principle: F₁/A₁ = F₂/A₂, so F₂ = 100 × (0.4 ÷ 0.02) = 2000 N. (Option A was printed as '%00 N', probably 500 N.)"
+  },
+  {
+   "id": "CA2526B-13",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "In a resistance thermometer, the resistances at 0 °C and 100 °C are 5.8 Ω and 8.4 Ω respectively. The temperature corresponding to a resistance of 6.2 Ω is:",
+   "o": [
+    "12.40 °C",
+    "13.40 °C",
+    "15.40 °C",
+    "14.40 °C"
+   ],
+   "a": 2,
+   "e": "θ = (R − R₀) ÷ (R₁₀₀ − R₀) × 100 = (6.2 − 5.8) ÷ (8.4 − 5.8) × 100 = 0.4 ÷ 2.6 × 100 = 15.4 °C."
+  },
+  {
+   "id": "CA2526B-14",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "Water is flowing through a pipe with an initial speed of 4 m/s and cross-sectional area of 0.02 m². If the pipe narrows to a cross-sectional area of 0.01 m², what is the velocity of water in the narrower section?",
+   "o": [
+    "2 m/s",
+    "4 m/s",
+    "8 m/s",
+    "16 m/s"
+   ],
+   "a": 2,
+   "e": "Continuity: A₁v₁ = A₂v₂, so v₂ = 0.02 × 4 ÷ 0.01 = 8 m/s."
+  },
+  {
+   "id": "CA2526B-15",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group B",
+   "q": "Three springs with spring constants 20 N/m, 30 N/m and 50 N/m are connected in parallel. A force of 300 N is applied. The effective extension is:",
+   "o": [
+    "100 m",
+    "15.76 m",
+    "8.0 m",
+    "3.0 m"
+   ],
+   "a": 3,
+   "e": "Parallel: k = 20 + 30 + 50 = 100 N/m. Extension = F/k = 300 ÷ 100 = 3.0 m."
+  },
+  {
+   "id": "CA2526C-01",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Along a streamline:",
+   "o": [
+    "The velocity of all fluid particles crossing a given position is constant",
+    "The velocity of a fluid particle remains constant",
+    "The speed of all fluid particles at a given instant is constant",
+    "None of the above"
+   ],
+   "a": 0,
+   "e": "In steady (streamline) flow, every particle that passes a given point has the same velocity there. A single particle can still speed up or slow down as it moves along the streamline."
+  },
+  {
+   "id": "CA2526C-02",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "The reciprocal of bulk modulus is called",
+   "o": [
+    "Rigidity",
+    "Strain",
+    "Elasticity",
+    "Compressibility"
+   ],
+   "a": 3,
+   "e": "Compressibility = 1/K: how easily the volume is squeezed."
+  },
+  {
+   "id": "CA2526C-03",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "After terminal velocity is reached, the acceleration of a falling body in a fluid is:",
+   "o": [
+    "Zero",
+    "Equal to g",
+    "Less than g",
+    "Greater than g"
+   ],
+   "a": 0,
+   "e": "At terminal velocity, weight = upthrust + viscous drag, so the net force is zero and the acceleration is zero."
+  },
+  {
+   "id": "CA2526C-04",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "A tank has a small hole at the bottom. If the height of the liquid above the hole is 2 m, what is the velocity of efflux (flow speed) from the hole?",
+   "o": [
+    "1.4 m/s",
+    "4.4 m/s",
+    "6.3 m/s",
+    "8.6 m/s"
+   ],
+   "a": 2,
+   "e": "Torricelli: v = √(2gh) = √(2 × 9.8 × 2) = √39.2 = 6.3 m/s."
+  },
+  {
+   "id": "CA2526C-05",
+   "course": "PHY103",
+   "topic": "Heat transfer",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "If a liquid is heated in space under no gravity, the transfer of heat will take place by the process of",
+   "o": [
+    "Conduction",
+    "Convection",
+    "Radiation",
+    "all of the options"
+   ],
+   "a": 0,
+   "e": "Convection needs gravity (warm fluid rises because it is less dense). With no gravity there is no convection, so heat moves through the liquid by conduction. (Radiation can also carry heat, but the expected answer for heat transfer through the liquid is conduction.)"
+  },
+  {
+   "id": "CA2526C-06",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "A hydraulic press has a small piston of area 0.01 m² and a large piston of area 0.5 m². If a force of 200 N is applied to the small piston, what force is exerted by the large piston?",
+   "o": [
+    "2000 N",
+    "5000 N",
+    "10000 N",
+    "None of the above"
+   ],
+   "a": 2,
+   "e": "F₂ = F₁ × A₂/A₁ = 200 × 0.5 ÷ 0.01 = 10 000 N."
+  },
+  {
+   "id": "CA2526C-07",
+   "course": "PHY103",
+   "topic": "Kinetic theory",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "The average kinetic energy of gas molecules is directly proportional to:",
+   "o": [
+    "Pressure",
+    "Volume",
+    "The square root of temperature",
+    "Absolute temperature"
+   ],
+   "a": 3,
+   "e": "Average KE = (3/2)kT, so it is proportional to the absolute (kelvin) temperature."
+  },
+  {
+   "id": "CA2526C-09",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "To break a wire, a stress of 10⁶ N/m² is required. If density = 3 × 10³ kg/m³, the length that will break under its own weight is:",
+   "o": [
+    "34 m",
+    "30 m",
+    "300 m",
+    "3 m"
+   ],
+   "a": 0,
+   "e": "Breaking stress = ρLg, so L = 10⁶ ÷ (3 × 10³ × 9.8) = 34 m. (With g = 10 m/s² it is 33.3 m; 34 m is the intended answer. The screenshot shows '106', which is 10⁶ with the power lost.)"
+  },
+  {
+   "id": "CA2526C-11",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "A 2 kg object is partially submerged in a liquid of density 800 kg/m³. If the volume of the object is 0.003 m³, what volume is submerged?",
+   "o": [
+    "0.0025 m³",
+    "0.002 m³",
+    "0.0015 m³",
+    "0.003 m³"
+   ],
+   "a": 0,
+   "e": "A floating object displaces its own weight of liquid: ρ × V_sub = m, so V_sub = 2 ÷ 800 = 0.0025 m³."
+  },
+  {
+   "id": "CA2526C-12",
+   "course": "PHY103",
+   "topic": "Thermal expansion",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Which statement is correct about the thermal expansion of gases?",
+   "o": [
+    "Gases expand more than liquids for a given temperature rise",
+    "When temperature increases, the volume of gas decreases",
+    "When pressure increases, the volume increases",
+    "The main factors that determine the thermal expansion of gases are mass and density"
+   ],
+   "a": 0,
+   "e": "Gases have much larger expansivities than liquids (about 1/273 per K at constant pressure). The other statements contradict Charles's law and Boyle's law."
+  },
+  {
+   "id": "CA2526C-13",
+   "course": "PHY103",
+   "topic": "Temperature",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Which among the following represents the required range for a clinical thermometer?",
+   "o": [
+    "25 °C – 35 °C",
+    "15 °C – 32 °C",
+    "35 °C – 43 °C",
+    "20 °C – 30 °C"
+   ],
+   "a": 2,
+   "e": "A clinical thermometer only needs to cover human body temperatures, roughly 35 °C to 42/43 °C."
+  },
+  {
+   "id": "CA2526C-14",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Which equation represents the First Law of Thermodynamics?",
+   "o": [
+    "Q = mcθ",
+    "Q = mL",
+    "ΔQ = ΔU + W",
+    "W = Fd"
+   ],
+   "a": 2,
+   "e": "Heat supplied = increase in internal energy + work done by the gas: ΔQ = ΔU + W."
+  },
+  {
+   "id": "CA2526C-15",
+   "course": "PHY103",
+   "topic": "Fluids",
+   "src": "2025/26 PHY-CM103 CA, Group C",
+   "q": "Water flows through a pipe of area 0.05 m² at a velocity of 4 m/s. What is its discharge rate in m³/s?",
+   "o": [
+    "0.02",
+    "0.2",
+    "0.8",
+    "1.25"
+   ],
+   "a": 1,
+   "e": "Discharge Q = A × v = 0.05 × 4 = 0.2 m³/s."
+  }
+ ]
 }
