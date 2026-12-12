@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12g",
+ "version": "2026-12-12h",
  "courses": [
   {
    "id": "PHY101",
@@ -5352,6 +5352,1057 @@
    ],
    "a": 2,
    "e": "Poiseuille flow: v_avg = ΔP r²/(8ηL) = 450 × (2.4 × 10⁻³)²/(8 × 0.00272 × 0.085) = 1.4 m/s."
+  },
+  {
+   "id": "PHY103PQ70-001",
+   "course": "PHY103",
+   "topic": "Temperature & thermometry",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The volume of liquid relative to glass in a liquid-in-glass thermometer at 273 K is given by Vθ = V₀(1 + aθ + bθ²), where a = 2 × 10⁻³ and b = 3 × 10⁻⁶. The temperature shown when the gas-scale reads 300 K is:",
+   "o": [
+    "24.4 °C",
+    "30.0 °C",
+    "97.4 °C",
+    "297.4 °C"
+   ],
+   "a": 0,
+   "e": "The liquid thermometer is linear in the apparent volume change. Reading θₗ = 100 × (aθ + bθ²)/(100a + 10⁴b) with θ = 27 °C: (0.054 + 0.00219)/(0.2 + 0.03) × 100 = 24.4 °C."
+  },
+  {
+   "id": "PHY103PQ70-002",
+   "course": "PHY103",
+   "topic": "Temperature & thermometry",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A resistance thermometer has a resistance of 2.6 Ω at the triple point of water. When placed in new surroundings its resistance is 5.6 Ω. What temperature does it record? (Triple-point = 273.16 K)",
+   "o": [
+    "59.34 K",
+    "543.4 K",
+    "368.27 K",
+    "588.3 K"
+   ],
+   "a": 3,
+   "e": "T = (R/R_tp) × 273.16 = (5.6/2.6) × 273.16 ≈ 588.3 K."
+  },
+  {
+   "id": "PHY103PQ70-009",
+   "course": "PHY103",
+   "topic": "Heat & calorimetry",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "100 g of water at 80 °C is mixed with 200 g of water at 20 °C. What is the final temperature? (c_water = 4200 J kg⁻¹ K⁻¹)",
+   "o": [
+    "40 °C",
+    "45 °C",
+    "50 °C",
+    "60 °C"
+   ],
+   "a": 0,
+   "e": "Heat lost = heat gained: 0.1(80−T) = 0.2(T−20) → T = 40 °C."
+  },
+  {
+   "id": "PHY103PQ70-014",
+   "course": "PHY103",
+   "topic": "Heat & calorimetry",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A blackbody at temperature T radiates energy at rate P. If the temperature is doubled to 2T, the new rate of radiation is:",
+   "o": [
+    "2P",
+    "4P",
+    "8P",
+    "16P"
+   ],
+   "a": 3,
+   "e": "Stefan-Boltzmann law: P ∝ T⁴. (2T)⁴ = 16T⁴, so P becomes 16P."
+  },
+  {
+   "id": "PHY103PQ70-015",
+   "course": "PHY103",
+   "topic": "Heat & calorimetry",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The specific latent heat of vaporisation of water is 2.26 × 10⁶ J/kg. How much heat is needed to convert 0.5 kg of water at 100 °C to steam at 100 °C?",
+   "o": [
+    "1.13 × 10⁶ J",
+    "2.26 × 10⁶ J",
+    "4.52 × 10⁵ J",
+    "5.65 × 10⁵ J"
+   ],
+   "a": 0,
+   "e": "Q = mL = 0.5 × 2.26 × 10⁶ = 1.13 × 10⁶ J."
+  },
+  {
+   "id": "PHY103PQ70-010",
+   "course": "PHY103",
+   "topic": "Thermal expansion",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A steel rod of length 1.0 m and cross-section 2.0 × 10⁻⁴ m² is heated from 20 °C to 120 °C. If it is prevented from expanding, what compressive stress is developed? (α = 12 × 10⁻⁶ K⁻¹, Y = 2 × 10¹¹ Pa)",
+   "o": [
+    "2.4 × 10⁸ Pa",
+    "1.2 × 10⁸ Pa",
+    "4.8 × 10⁷ Pa",
+    "2.4 × 10⁷ Pa"
+   ],
+   "a": 0,
+   "e": "Stress = Y α ΔT = 2×10¹¹ × 12×10⁻⁶ × 100 = 2.4 × 10⁸ Pa."
+  },
+  {
+   "id": "PHY103PQ70-018",
+   "course": "PHY103",
+   "topic": "Thermal expansion",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Two rods of the same material and same cross-section, but lengths L and 2L, are heated by the same temperature rise ΔT. The ratio of the thermal expansions (longer to shorter) is:",
+   "o": [
+    "1:2",
+    "2:1",
+    "1:1",
+    "4:1"
+   ],
+   "a": 1,
+   "e": "ΔL = αLΔT. Longer rod expands twice as much: ratio = 2:1."
+  },
+  {
+   "id": "PHY103PQ70-004",
+   "course": "PHY103",
+   "topic": "Gas laws & kinetic theory",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A mole of an ideal gas occupies 32.3 × 10⁻³ m³ at 273 K. Find its volume at 300 K (pressure constant).",
+   "o": [
+    "29.5 × 10⁻³ m³",
+    "35.6 × 10⁻³ m³",
+    "87.2 × 10⁻³ m³",
+    "10.0 × 10⁻³ m³"
+   ],
+   "a": 1,
+   "e": "Charles' Law: V₂ = V₁ × T₂/T₁ = 32.3×10⁻³ × (300/273) ≈ 35.6 × 10⁻³ m³."
+  },
+  {
+   "id": "PHY103PQ70-005",
+   "course": "PHY103",
+   "topic": "Gas laws & kinetic theory",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The rms speed of hydrogen molecules is 1839 m/s at STP. Calculate the density of hydrogen. (P = 1.013 × 10⁵ N/m²)",
+   "o": [
+    "12.0 kg/m³",
+    "0.09 kg/m³",
+    "20 kg/m³",
+    "0.4 kg/m³"
+   ],
+   "a": 1,
+   "e": "ρ = 3P/v²_rms = 3 × 1.013×10⁵ / (1839)² ≈ 0.09 kg/m³."
+  },
+  {
+   "id": "PHY103PQ70-006",
+   "course": "PHY103",
+   "topic": "Gas laws & kinetic theory",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A gas at 27 °C and 1.0 × 10⁵ Pa occupies 3.0 L. What volume does it occupy at 127 °C and 2.0 × 10⁵ Pa?",
+   "o": [
+    "3.0 L",
+    "2.0 L",
+    "4.0 L",
+    "1.5 L"
+   ],
+   "a": 1,
+   "e": "PV/T = const: V₂ = P₁V₁T₂/(T₁P₂) = (1×10⁵ × 3.0 × 400)/(300 × 2×10⁵) = 2.0 L."
+  },
+  {
+   "id": "PHY103PQ70-007",
+   "course": "PHY103",
+   "topic": "Gas laws & kinetic theory",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The temperature of a gas is raised from 27 °C to 927 °C. By what factor does the rms speed of the gas molecules change?",
+   "o": [
+    "√2",
+    "2",
+    "√3",
+    "3"
+   ],
+   "a": 1,
+   "e": "v_rms ∝ √T (K). √(1200/300) = √4 = 2."
+  },
+  {
+   "id": "PHY103PQ70-008",
+   "course": "PHY103",
+   "topic": "Gas laws & kinetic theory",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A fixed mass of gas at constant pressure has its temperature changed from 0 °C to 273 °C. The ratio of the new volume to the original volume is:",
+   "o": [
+    "1:2",
+    "2:1",
+    "1:1",
+    "4:1"
+   ],
+   "a": 1,
+   "e": "V ∝ T (K): V₂/V₁ = 546/273 = 2."
+  },
+  {
+   "id": "PHY103PQ70-017",
+   "course": "PHY103",
+   "topic": "Gas laws & kinetic theory",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The mean free path of gas molecules INCREASES when:",
+   "o": [
+    "Pressure increases at constant temperature",
+    "Temperature decreases at constant pressure",
+    "Pressure decreases at constant temperature",
+    "Both pressure and temperature increase equally"
+   ],
+   "a": 2,
+   "e": "λ ∝ 1/n (number density). Decreasing pressure reduces n, increasing λ."
+  },
+  {
+   "id": "PHY103PQ70-011",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The internal energy of an ideal monatomic gas is given by U = (3/2)nRT. For 2 moles at 300 K, U equals: (R = 8.314 J mol⁻¹ K⁻¹)",
+   "o": [
+    "2494 J",
+    "4988 J",
+    "7482 J",
+    "9976 J"
+   ],
+   "a": 2,
+   "e": "U = 1.5 × 2 × 8.314 × 300 = 7482 J."
+  },
+  {
+   "id": "PHY103PQ70-012",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The work done by 1 mole of an ideal gas expanding isothermally at 300 K from volume V to 3V is: (R = 8.314 J mol⁻¹ K⁻¹)",
+   "o": [
+    "2740 J",
+    "1370 J",
+    "5480 J",
+    "912 J"
+   ],
+   "a": 0,
+   "e": "W = nRT ln(V₂/V₁) = 1 × 8.314 × 300 × ln3 ≈ 2740 J."
+  },
+  {
+   "id": "PHY103PQ70-013",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A Carnot engine operates between 500 K and 300 K. What is its maximum efficiency?",
+   "o": [
+    "60%",
+    "40%",
+    "50%",
+    "75%"
+   ],
+   "a": 1,
+   "e": "η = 1 − T_cold/T_hot = 1 − 300/500 = 0.40 = 40%."
+  },
+  {
+   "id": "PHY103PQ70-016",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "During an adiabatic process, 400 J of work is done on a gas. The change in internal energy is:",
+   "o": [
+    "−400 J",
+    "0J",
+    "+400 J",
+    "+800 J"
+   ],
+   "a": 2,
+   "e": "For an adiabatic process Q = 0, so ΔU = W_on = +400 J (First Law)."
+  },
+  {
+   "id": "PHY103PQ70-020",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A wire 2 m long and cross-section 1 mm² is stretched by 1 mm under a load of 100 N. What is its Young's modulus?",
+   "o": [
+    "2 × 10¹¹ Pa",
+    "1 × 10¹¹ Pa",
+    "4 × 10¹¹ Pa",
+    "5 × 10¹⁰ Pa"
+   ],
+   "a": 0,
+   "e": "Y = (F/A)/(e/L) = (100/10⁻⁶)/(0.001/2) = 10⁸/5×10⁻⁴ = 2 × 10¹¹ Pa."
+  },
+  {
+   "id": "PHY103PQ70-021",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The bulk modulus of a liquid is 2.1 × 10⁹ Pa. If the pressure on 1 m³ of liquid is increased by 2.1 × 10⁷ Pa, the decrease in volume is:",
+   "o": [
+    "0.01 m³",
+    "0.001 m³",
+    "0.1 m³",
+    "0.0001 m³"
+   ],
+   "a": 0,
+   "e": "B = −ΔP/(ΔV/V) → ΔV = ΔP × V / B = 2.1×10⁷ × 1 / 2.1×10⁹ = 0.01 m³."
+  },
+  {
+   "id": "PHY103PQ70-022",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Hooke's Law is valid up to which point on a stress-strain curve?",
+   "o": [
+    "Elastic limit",
+    "Yield point",
+    "Proportionality limit",
+    "Breaking point"
+   ],
+   "a": 2,
+   "e": "Hooke's law (stress ∝ strain) holds up to the limit of proportionality. (The elastic limit is slightly beyond it.)"
+  },
+  {
+   "id": "PHY103PQ70-023",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The stress at which extension of a material takes place more quickly than the increase in load is called the:",
+   "o": [
+    "Elastic point",
+    "Plastic point",
+    "Breaking point",
+    "Yielding point"
+   ],
+   "a": 3,
+   "e": "This is the yield point — beyond it, large plastic deformation occurs with little additional load."
+  },
+  {
+   "id": "PHY103PQ70-024",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A copper wire (Y = 1.2 × 10¹¹ Pa) of length 1.5 m and radius 0.5 mm is loaded with 10 kg. Calculate the extension. (g = 9.8 m/s²)",
+   "o": [
+    "1.56 mm",
+    "0.78 mm",
+    "3.12 mm",
+    "0.39 mm"
+   ],
+   "a": 0,
+   "e": "e = FL/(YA) = (10×9.8×1.5)/(1.2×10¹¹ × π×(0.5×10⁻³)²) ≈ 1.56 × 10⁻³ m."
+  },
+  {
+   "id": "PHY103PQ70-025",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Which of the following materials has the highest Young's modulus?",
+   "o": [
+    "Rubber",
+    "Aluminium",
+    "Steel",
+    "Copper"
+   ],
+   "a": 2,
+   "e": "Steel has Y ≈ 2 × 10¹¹ Pa, the highest among common materials listed."
+  },
+  {
+   "id": "PHY103PQ70-026",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The modulus of rigidity (shear modulus) relates:",
+   "o": [
+    "Tensile stress to tensile strain",
+    "Shear stress to shear strain",
+    "Bulk stress to bulk strain",
+    "Lateral strain to longitudinal strain"
+   ],
+   "a": 1,
+   "e": "Shear modulus G = shear stress / shear strain."
+  },
+  {
+   "id": "PHY103PQ70-027",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Poisson's ratio is defined as the ratio of:",
+   "o": [
+    "Longitudinal strain to lateral strain",
+    "Lateral strain to longitudinal strain",
+    "Stress to strain",
+    "Shear stress to shear strain"
+   ],
+   "a": 1,
+   "e": "σ = −(lateral strain)/(longitudinal strain). The magnitude is lateral/longitudinal."
+  },
+  {
+   "id": "PHY103PQ70-028",
+   "course": "PHY103",
+   "topic": "Elasticity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A wire of length 4 m and diameter 2 mm is stretched by 0.2 mm under a load of 80 N. The energy stored in the wire is:",
+   "o": [
+    "8 × 10⁻³ J",
+    "4 × 10⁻³ J",
+    "16 × 10⁻³ J",
+    "2 × 10⁻³ J"
+   ],
+   "a": 0,
+   "e": "U = ½ × F × e = ½ × 80 × 0.2×10⁻³ = 8 × 10⁻³ J."
+  },
+  {
+   "id": "PHY103PQ70-029",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "What scientific rule states that the pressure exerted by a moving stream of fluid is less than the pressure of the surrounding fluid?",
+   "o": [
+    "Archimedes' principle",
+    "Pascal's principle",
+    "Bernoulli's principle",
+    "Stefan-Boltzmann law"
+   ],
+   "a": 2,
+   "e": "Bernoulli's principle: in a streamline flow, increased speed means decreased pressure."
+  },
+  {
+   "id": "PHY103PQ70-030",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The braking system on a car is an example of:",
+   "o": [
+    "A hydraulic system",
+    "Buoyancy",
+    "Bernoulli's principle",
+    "Newton's third law"
+   ],
+   "a": 0,
+   "e": "Hydraulic brakes transmit force via incompressible fluid using Pascal's principle."
+  },
+  {
+   "id": "PHY103PQ70-031",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Relative density is defined as:",
+   "o": [
+    "Density of substance / density of 1 kg of water",
+    "Density of water / density of substance",
+    "Mass of substance / mass of water",
+    "Density of substance / density of water"
+   ],
+   "a": 3,
+   "e": "Relative density = density of substance / density of water at 4 °C."
+  },
+  {
+   "id": "PHY103PQ70-032",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The ratio of the area of the small piston to that of the large piston in a hydraulic press is 1:25. What is the minimum force required at the small piston to lift a load of 1500 N?",
+   "o": [
+    "60 N",
+    "100 N",
+    "1475 N",
+    "1525 N"
+   ],
+   "a": 0,
+   "e": "F_small = F_large × (A_small/A_large) = 1500 × (1/25) = 60 N."
+  },
+  {
+   "id": "PHY103PQ70-033",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A hydraulic lift has a piston of radius 20 cm. What pressure is required to lift a 3500 kg load? (g = 9.8 m/s²)",
+   "o": [
+    "121,426.7 N/m²",
+    "182,465.4 N/m²",
+    "272,870 N/m²",
+    "352,138.2 N/m²"
+   ],
+   "a": 2,
+   "e": "P = F/A = (3500×9.8)/(π×0.04) = 34,300/0.1257 ≈ 272,870 N/m²."
+  },
+  {
+   "id": "PHY103PQ70-034",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A cylindrical tank of height 3 m is filled with water. An external pressure of 1500 N/m² is applied to the surface. Calculate the total pressure at the bottom. (ρ = 1000 kg/m³, g = 10 m/s²)",
+   "o": [
+    "30,000 N/m²",
+    "31,500 N/m²",
+    "28,500 N/m²",
+    "33,000 N/m²"
+   ],
+   "a": 1,
+   "e": "P = P_ext + ρgh = 1500 + 1000×10×3 = 31,500 N/m²."
+  },
+  {
+   "id": "PHY103PQ70-035",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "An object of volume 200 cm³ is fully submerged in water (ρ = 1000 kg/m³). What is the buoyant force on it? (g = 10 m/s²)",
+   "o": [
+    "0.2 N",
+    "2.0 N",
+    "20.0 N",
+    "200 N"
+   ],
+   "a": 1,
+   "e": "F_b = ρVg = 1000 × 200×10⁻⁶ × 10 = 2.0 N."
+  },
+  {
+   "id": "PHY103PQ70-036",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A block of wood (density 600 kg/m³) floats in water (density 1000 kg/m³). What fraction of its volume is submerged?",
+   "o": [
+    "0.4",
+    "0.6",
+    "0.5",
+    "0.8"
+   ],
+   "a": 1,
+   "e": "Fraction submerged = ρ_object/ρ_fluid = 600/1000 = 0.6."
+  },
+  {
+   "id": "PHY103PQ70-037",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Pascal's principle states that pressure applied to a confined fluid:",
+   "o": [
+    "Is absorbed by the container walls",
+    "Is transmitted undiminished in all directions",
+    "Decreases with depth",
+    "Acts only in the direction of application"
+   ],
+   "a": 1,
+   "e": "Pascal's principle: pressure applied to an enclosed fluid is transmitted equally throughout."
+  },
+  {
+   "id": "PHY103PQ70-038",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The pressure at a depth h in a liquid of density ρ (atmospheric pressure P₀) is:",
+   "o": [
+    "P₀ − ρgh",
+    "P₀ + ρgh",
+    "ρgh",
+    "P₀ × ρgh"
+   ],
+   "a": 1,
+   "e": "Total pressure = atmospheric pressure + gauge pressure = P₀ + ρgh."
+  },
+  {
+   "id": "PHY103PQ70-039",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A U-tube manometer contains mercury (ρ = 13,600 kg/m³). If one side is 5 cm higher than the other, what is the pressure difference? (g = 9.8 m/s²)",
+   "o": [
+    "3332 Pa",
+    "6664 Pa",
+    "1666 Pa",
+    "9996 Pa"
+   ],
+   "a": 1,
+   "e": "ΔP = ρgh = 13,600 × 9.8 × 0.05 = 6664 Pa."
+  },
+  {
+   "id": "PHY103PQ70-040",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A rectangular block (4 m × 2 m × 1 m) of density 800 kg/m³ floats in water. What depth of the block is submerged? (g = 10 m/s²)",
+   "o": [
+    "0.8 m",
+    "0.6 m",
+    "0.4 m",
+    "0.5 m"
+   ],
+   "a": 0,
+   "e": "Fraction submerged = 800/1000 = 0.8, so depth = 0.8 × 1 m = 0.8 m."
+  },
+  {
+   "id": "PHY103PQ70-041",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A hydraulic press has pistons of area 0.02 m² and 0.5 m². A force of 200 N is applied to the small piston. What load can the large piston support?",
+   "o": [
+    "8N",
+    "500 N",
+    "5000 N",
+    "2500 N"
+   ],
+   "a": 2,
+   "e": "By Pascal's: F_large = F_small × (A_large/A_small) = 200 × (0.5/0.02) = 5000 N."
+  },
+  {
+   "id": "PHY103PQ70-042",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Archimedes' principle states that the upthrust on a body immersed in a fluid equals:",
+   "o": [
+    "The weight of the body",
+    "The volume of fluid displaced",
+    "The weight of the fluid displaced",
+    "The density of the fluid times gravity"
+   ],
+   "a": 2,
+   "e": "Upthrust = weight of displaced fluid = ρ_fluid × V_displaced × g."
+  },
+  {
+   "id": "PHY103PQ70-044",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The diameters of a venturimeter are 5.0 × 10⁻² m and 2.0 × 10⁻² m. The mercury-level difference in the manometer is 2.0 × 10⁻² m. Find the pipeline flow speed.",
+   "o": [
+    "3.0 m/s",
+    "7.0 m/s",
+    "1.0 m/s",
+    "None of the other options"
+   ],
+   "a": 3,
+   "e": "Assuming water flows: ΔP = (ρ_Hg − ρ_w)gh = 12 600 × 9.8 × 0.020 = 2470 Pa. (A₁/A₂)² = (5/2)⁴ = 39.1. v₁ = √[2ΔP/(ρ((A₁/A₂)² − 1))] = √(4940/38 100) = 0.36 m/s, which is none of A–C. So D. (Note: The compiler gave C (1.0 m/s); the working gives about 0.36 m/s, so D.)"
+  },
+  {
+   "id": "PHY103PQ70-045",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Incompressible oil (ρ = 850 kg/m³) is pumped at 9.5 L/s through a pipe of diameter 8.0 cm. Find the flow speed and mass flow rate.",
+   "o": [
+    "2.5 m/s and 4.1 kg/s",
+    "1.0 m/s and 5.4 kg/s",
+    "3.1 m/s and 10.5 kg/s",
+    "1.9 m/s and 8.1 kg/s"
+   ],
+   "a": 3,
+   "e": "A = π(0.04)² = 5.027×10⁻³ m². v = 9.5×10⁻³/5.027×10⁻³ ≈ 1.9 m/s. ṁ = 850 × 9.5×10⁻³ ≈ 8.1 kg/s."
+  },
+  {
+   "id": "PHY103PQ70-046",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The equation of continuity A₁v₁ = A₂v₂ expresses the conservation of:",
+   "o": [
+    "Energy",
+    "Momentum",
+    "Mass",
+    "Pressure"
+   ],
+   "a": 2,
+   "e": "The continuity equation states that mass flow rate is constant in an incompressible fluid."
+  },
+  {
+   "id": "PHY103PQ70-047",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Water flows through a horizontal pipe that narrows from 6 cm to 3 cm diameter. If the speed in the wider section is 2 m/s, what is the speed in the narrower section?",
+   "o": [
+    "4 m/s",
+    "8 m/s",
+    "1 m/s",
+    "16 m/s"
+   ],
+   "a": 1,
+   "e": "A₁v₁ = A₂v₂: v₂ = (d₁/d₂)² × v₁ = (6/3)² × 2 = 8 m/s."
+  },
+  {
+   "id": "PHY103PQ70-048",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Bernoulli's equation P + ½ρv² + ρgh = constant is an expression of conservation of:",
+   "o": [
+    "Mass",
+    "Momentum",
+    "Energy",
+    "Angular momentum"
+   ],
+   "a": 2,
+   "e": "Bernoulli's equation is derived from the work-energy theorem and expresses conservation of energy."
+  },
+  {
+   "id": "PHY103PQ70-049",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Air flows over the top surface of an aircraft wing at 80 m/s and under the bottom surface at 60 m/s. The wing area is 20 m². Calculate the lift force. (ρ_air = 1.2 kg/m³)",
+   "o": [
+    "13,440 N",
+    "26,880 N",
+    "6,720 N",
+    "33,600 N"
+   ],
+   "a": 3,
+   "e": "ΔP = ½ρ(v_top² − v_bottom²) = ½ × 1.2 × (6400 − 3600) = 1680 Pa. Lift = ΔP × A = 1680 × 20 = 33 600 N. (Note: The compiler chose B although its own working gives D.)"
+  },
+  {
+   "id": "PHY103PQ70-050",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Torricelli's theorem states that the speed of efflux of a liquid through a small hole at depth h below the surface is:",
+   "o": [
+    "v = √(gh)",
+    "v = √(2gh)",
+    "v = 2√(gh)",
+    "v = gh"
+   ],
+   "a": 1,
+   "e": "Applying Bernoulli between the free surface and the hole: v = √(2gh)."
+  },
+  {
+   "id": "PHY103PQ70-051",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A large open tank has a small hole 1.8 m below the water surface. What is the speed of the water leaving the hole? (g = 10 m/s²)",
+   "o": [
+    "3 m/s",
+    "6 m/s",
+    "9 m/s",
+    "12 m/s"
+   ],
+   "a": 1,
+   "e": "v = √(2gh) = √(2 × 10 × 1.8) = √36 = 6 m/s."
+  },
+  {
+   "id": "PHY103PQ70-052",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "In Bernoulli's equation, ½ρv² represents:",
+   "o": [
+    "Static pressure",
+    "Dynamic pressure",
+    "Hydrostatic pressure",
+    "Total pressure"
+   ],
+   "a": 1,
+   "e": "½ρv² is the kinetic energy per unit volume, called dynamic pressure."
+  },
+  {
+   "id": "PHY103PQ70-053",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Water flows through a horizontal constriction. Compared to the wider section, in the narrower section the:",
+   "o": [
+    "Pressure and velocity both increase",
+    "Pressure increases and velocity decreases",
+    "Pressure decreases and velocity increases",
+    "Pressure and velocity both decrease"
+   ],
+   "a": 2,
+   "e": "By continuity velocity increases in the narrower section; by Bernoulli, pressure decreases."
+  },
+  {
+   "id": "PHY103PQ70-055",
+   "course": "PHY103",
+   "topic": "Fluids (hydrostatics & flow)",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The volume flow rate Q through a venturimeter is proportional to:",
+   "o": [
+    "√(ΔP)",
+    "ΔP",
+    "ΔP²",
+    "1/√(ΔP)"
+   ],
+   "a": 0,
+   "e": "Q = A_throat × √(2ΔP/ρ(1−(A₂/A₁)²)). Q ∝ √(ΔP)."
+  },
+  {
+   "id": "PHY103PQ70-056",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A soap bubble 50.0 mm in diameter contains an excess pressure of 2 bar. Find the surface tension in the soap film.",
+   "o": [
+    "3450 N/m",
+    "2950 N/m",
+    "1250 N/m",
+    "4520 N/m"
+   ],
+   "a": 2,
+   "e": "ΔP = 4γ/r → γ = ΔP × r/4 = 2×10⁵ × 0.025/4 = 1250 N/m."
+  },
+  {
+   "id": "PHY103PQ70-057",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Water (surface tension 0.4 N/m) rises in a 3 mm diameter tube by 6 mm above the outside level. Calculate the contact angle. (ρ = 1000 kg/m³, g = 9.8 m/s²)",
+   "o": [
+    "120.3°",
+    "83.7°",
+    "110.2°",
+    "45.4°"
+   ],
+   "a": 1,
+   "e": "cos θ = hρgr/(2γ) = (0.006 × 1000 × 9.8 × 0.0015)/(2 × 0.4) ≈ 0.11, θ ≈ 83.7°."
+  },
+  {
+   "id": "PHY103PQ70-058",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The excess pressure inside a spherical liquid drop of radius r and surface tension γ is:",
+   "o": [
+    "4γ/r",
+    "2γ/r",
+    "γ/r",
+    "8γ/r"
+   ],
+   "a": 1,
+   "e": "A liquid drop has one surface, so ΔP = 2γ/r. A soap bubble has two surfaces: ΔP = 4γ/r."
+  },
+  {
+   "id": "PHY103PQ70-059",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Water rises to a height of 4.0 cm in a capillary tube of radius 0.3 mm. What is the surface tension of water? (ρ = 1000 kg/m³, g = 9.8 m/s², contact angle = 0°)",
+   "o": [
+    "0.0588 N/m",
+    "0.1176 N/m",
+    "0.0294 N/m",
+    "0.0882 N/m"
+   ],
+   "a": 0,
+   "e": "γ = ρghr/(2cosθ) = 1000×9.8×0.04×0.0003/(2×1) ≈ 0.0588 N/m."
+  },
+  {
+   "id": "PHY103PQ70-060",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The angle of contact for mercury with glass is approximately 135°. This means mercury in a glass capillary tube will:",
+   "o": [
+    "Rise above the outside level",
+    "Remain at the same level",
+    "Be depressed below the outside level",
+    "Overflow the tube"
+   ],
+   "a": 2,
+   "e": "When contact angle > 90°, cos θ < 0, meaning capillary depression (mercury is depressed in glass)."
+  },
+  {
+   "id": "PHY103PQ70-061",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The surface tension of a liquid can be defined as the force per unit length acting:",
+   "o": [
+    "Perpendicular to the surface",
+    "Along the surface at right angles to any line in the surface",
+    "Along the surface parallel to any line in the surface",
+    "Normal to the liquid surface"
+   ],
+   "a": 1,
+   "e": "Surface tension = force per unit length acting tangentially along the surface, perpendicular to a line drawn in it."
+  },
+  {
+   "id": "PHY103PQ70-062",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A needle of mass 0.05 g and length 4.0 cm floats on water. What is the surface tension supporting it? (g = 9.8 m/s²)",
+   "o": [
+    "0.006125 N/m",
+    "0.01225 N/m",
+    "0.0245 N/m",
+    "0.049 N/m"
+   ],
+   "a": 0,
+   "e": "Surface tension acts along both sides: 2γL = mg → γ = mg/(2L) = (0.05×10⁻³×9.8)/(2×0.04) ≈ 6.125×10⁻³ N/m."
+  },
+  {
+   "id": "PHY103PQ70-063",
+   "course": "PHY103",
+   "topic": "Surface tension",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Which of the following is NOT a factor affecting surface tension?",
+   "o": [
+    "Temperature",
+    "Impurities in the liquid",
+    "The colour of the liquid",
+    "Nature of the liquid"
+   ],
+   "a": 2,
+   "e": "Surface tension depends on temperature, impurities, and the liquid's nature — not its colour."
+  },
+  {
+   "id": "PHY103PQ70-064",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Poiseuille's formula for viscous flow through a pipe (radius r, length L, pressure drop ΔP, viscosity η) is:",
+   "o": [
+    "Q = πΔPr²/(4ηL)",
+    "Q = πΔPr⁴/(8ηL)",
+    "Q = πΔPr³/(8ηL)",
+    "Q = 4πΔPr⁴/(ηL)"
+   ],
+   "a": 1,
+   "e": "Poiseuille's Law: Q = πΔPr⁴/(8ηL). Flow rate depends strongly on radius (r⁴)."
+  },
+  {
+   "id": "PHY103PQ70-065",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The SI unit of dynamic viscosity is:",
+   "o": [
+    "Pa",
+    "Pa·s",
+    "m²/s",
+    "N/m"
+   ],
+   "a": 1,
+   "e": "Dynamic viscosity η has SI unit Pascal-second (Pa·s), equivalent to N·s/m² or kg/(m·s)."
+  },
+  {
+   "id": "PHY103PQ70-066",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "Stokes' law gives the viscous drag force on a sphere of radius r moving at velocity v in a fluid of viscosity η as:",
+   "o": [
+    "F = 6πηrv",
+    "F = 4πηrv",
+    "F = 2πηrv",
+    "F = πηrv"
+   ],
+   "a": 0,
+   "e": "Stokes' law: F = 6πηrv. This applies for laminar flow at low Reynolds number."
+  },
+  {
+   "id": "PHY103PQ70-067",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "A steel ball of radius 1 mm falls at terminal velocity in oil of viscosity 0.5 Pa·s. If ρ_steel = 7800 kg/m³ and ρ_oil = 900 kg/m³, the terminal velocity is: (g = 9.8 m/s²)",
+   "o": [
+    "0.114 m/s",
+    "0.057 m/s",
+    "0.228 m/s",
+    "0.029 m/s"
+   ],
+   "a": 3,
+   "e": "v_t = 2r²(ρ_s − ρ_f)g/(9η) = 2 × (10⁻³)² × 6900 × 9.8/(9 × 0.5) = 0.030 m/s ≈ 0.029 m/s. (Note: The compiler chose B (0.057 m/s) although its own working gives 0.030 m/s, i.e. D.)"
+  },
+  {
+   "id": "PHY103PQ70-068",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The Reynolds number is used to predict:",
+   "o": [
+    "Surface tension in a liquid",
+    "Whether fluid flow is laminar or turbulent",
+    "The terminal velocity of a falling object",
+    "The pressure at the bottom of a tank"
+   ],
+   "a": 1,
+   "e": "Re = ρvL/η. Low Re (< ~2000) indicates laminar flow; high Re indicates turbulent flow."
+  },
+  {
+   "id": "PHY103PQ70-069",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "In Poiseuille flow, if the radius of a pipe is halved while all other factors remain constant, the volume flow rate becomes:",
+   "o": [
+    "Half",
+    "One quarter",
+    "One eighth",
+    "One sixteenth"
+   ],
+   "a": 3,
+   "e": "Q ∝ r⁴. Halving r: Q_new = (r/2)⁴/r⁴ × Q = (1/16)Q."
+  },
+  {
+   "id": "PHY103PQ70-070",
+   "course": "PHY103",
+   "topic": "Viscosity",
+   "src": "NAPS compilation · PHY 103 practice questions (answers checked)",
+   "q": "The kinematic viscosity is defined as:",
+   "o": [
+    "Dynamic viscosity × density",
+    "Dynamic viscosity / density",
+    "Density / dynamic viscosity",
+    "Dynamic viscosity × velocity"
+   ],
+   "a": 1,
+   "e": "Kinematic viscosity ν = η/ρ (dynamic viscosity divided by fluid density). SI unit: m²/s."
+  },
+  {
+   "id": "PHY101FSC-023",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · older FSC 105/115 test",
+   "q": "If A = 2i + 3j − k and B = 4i − 2j + 3k, find their dot product.",
+   "o": [
+    "−11",
+    "6i",
+    "1j",
+    "−1"
+   ],
+   "a": 3,
+   "e": "A·B = 8 − 6 − 3 = −1. A dot product is a scalar, so 6i and 1j cannot be right."
+  },
+  {
+   "id": "PHY101FSC-024",
+   "course": "PHY101",
+   "topic": "Circular motion & gravitation",
+   "src": "NAPS past questions · older FSC 105/115 test",
+   "q": "Which of the following equations is an expression of Kepler's third law?",
+   "o": [
+    "T² ∝ R³",
+    "mω²r = GmM/r²",
+    "mg = GM/r²",
+    "F = GMm/r",
+    "F = ma"
+   ],
+   "a": 0,
+   "e": "Kepler's third law: the square of the orbital period is proportional to the cube of the orbit's radius (semi-major axis)."
+  },
+  {
+   "id": "PHY103FSC-031",
+   "course": "PHY103",
+   "topic": "Heat & calorimetry",
+   "src": "NAPS past questions · older FSC 105/115 test",
+   "q": "Conduction is a process of heat transfer",
+   "o": [
+    "from one particle to another by actual motion of the heated particles",
+    "from one particle to another without actual motion of the particles",
+    "none of the above",
+    "from one body to another without direct contact"
+   ],
+   "a": 1,
+   "e": "In conduction, energy passes from particle to particle by vibrations and collisions; the particles themselves stay in place. (A describes convection, D radiation.)"
+  },
+  {
+   "id": "PHY103FSC-032",
+   "course": "PHY103",
+   "topic": "Thermodynamics",
+   "src": "NAPS past questions · older FSC 105/115 test",
+   "q": "Which of the following statements is true about an adiabatic process?",
+   "o": [
+    "No heat flows into or out of the system",
+    "The pressure is constant",
+    "The temperature is constant",
+    "The volume is constant"
+   ],
+   "a": 0,
+   "e": "Adiabatic means Q = 0. Constant pressure is isobaric, constant temperature isothermal, constant volume isochoric."
   }
  ],
  "topicOrder": [
