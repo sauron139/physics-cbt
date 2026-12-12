@@ -3,7 +3,7 @@
 'use strict';
 const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app'), sheet = $('#sheet'), timerEl = $('#timer'), homeBtn = $('#homeBtn'), barSub = $('#barSub');
-const LETTERS = 'ABCD';
+const LETTERS = 'ABCDEF';
 const SEC_PER_Q = 60;                       // exam mode: 1 minute per question
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem('cbt.' + k)) ?? d; } catch { return d; } },
@@ -77,7 +77,7 @@ function chooseMode(cid, topic = '') {
 
 function start(cid, mode, n, topic = '') {
   const qs = shuffle(poolFor(cid, topic)).slice(0, n).map(q => ({
-    id: q.id, order: q.fixed ? [0, 1, 2, 3] : shuffle([0, 1, 2, 3]), pick: null, flag: false
+    id: q.id, order: q.fixed ? q.o.map((_, i) => i) : shuffle(q.o.map((_, i) => i)), pick: null, flag: false
   }));
   run = { cid, mode, topic, qs, i: 0, startedAt: Date.now(), limit: mode === 'exam' ? n * SEC_PER_Q : 0, done: false };
   save(); showQuestion();
