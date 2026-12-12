@@ -39,9 +39,9 @@ function home() {
     <p class="lead">Past questions in CBT style. Practise with a timer like the real exam, or learn with instant answers.</p>
     ${BANK.courses.map(c => {
       const n = BANK.questions.filter(q => q.course === c.id).length, b = best[c.id];
-      return `<button class="card course" style="--c:${c.color}" data-c="${c.id}">
+      return `<button class="card course" style="--c:${c.color}" data-c="${c.id}" ${n ? '' : 'disabled'}>
         <b>${c.title}</b><small>${c.subtitle}</small>
-        <div class="meta">${n} questions${b ? ` · Best exam score: ${b.pct}%` : ''}</div></button>`;
+        <div class="meta">${n ? `${n} questions` : 'Coming soon'}${b ? ` · Best exam score: ${b.pct}%` : ''}</div></button>`;
     }).join('')}
     ${standalone ? '' : `<div class="card install"><b>📲 Install this app</b>
       <p class="note">${isIOS ? 'On iPhone: tap the Share button in Safari, then <b>Add to Home Screen</b>.'
@@ -53,27 +53,33 @@ function home() {
   scrollTo(0, 0);
 }
 
-function chooseMode(cid) {
-  const c = course(cid), pool = BANK.questions.filter(q => q.course === cid);
+const poolFor = (cid, topic) => BANK.questions.filter(q => q.course === cid && (!topic || q.topic === topic));
+function chooseMode(cid, topic = '') {
+  const c = course(cid), all = poolFor(cid), pool = poolFor(cid, topic);
   setBar(c.title, true);
+  const order = BANK.topicOrder || [];
+  const topics = [...new Set(all.map(q => q.topic))].sort((a, b) => ((order.indexOf(a) + 1) || 99) - ((order.indexOf(b) + 1) || 99) || a.localeCompare(b));
   const counts = [10, 20, 30, 40, 50].filter(n => n < pool.length).concat(pool.length);
   app.innerHTML = `
-    <h1>${c.title}</h1><p class="lead">${c.subtitle} · ${pool.length} questions available</p>
-    <div class="card"><label class="pick">Number of questions:
+    <h1>${c.title}</h1><p class="lead">${c.subtitle} · ${all.length} questions</p>
+    <div class="card"><label class="pick">Topic:
+      <select id="t"><option value="">All topics (${all.length})</option>${topics.map(t => `<option ${t === topic ? 'selected' : ''} value="${t}">${t} (${all.filter(q => q.topic === t).length})</option>`).join('')}</select></label>
+      <label class="pick">Number of questions:
       <select id="n">${counts.map(n => `<option ${n === Math.min(20, pool.length) ? 'selected' : ''} value="${n}">${n}${n === pool.length ? ' (all)' : ''}</option>`).join('')}</select></label>
       <p class="note">Questions and options are shuffled on every attempt.</p></div>
     <button class="card mode" id="exam"><b>⏱ Exam mode</b><span>Timed: 1 minute per question. Move freely between questions, flag the ones to revisit, then submit. Score and full review at the end.</span></button>
     <button class="card mode" id="practice"><b>📖 Practice mode</b><span>No timer. See the right answer and the explanation as soon as you choose.</span></button>`;
-  $('#exam').onclick = () => start(cid, 'exam', +$('#n').value);
-  $('#practice').onclick = () => start(cid, 'practice', +$('#n').value);
+  $('#t').onchange = e => chooseMode(cid, e.target.value);
+  $('#exam').onclick = () => start(cid, 'exam', +$('#n').value, topic);
+  $('#practice').onclick = () => start(cid, 'practice', +$('#n').value, topic);
   scrollTo(0, 0);
 }
 
-function start(cid, mode, n) {
-  const qs = shuffle(BANK.questions.filter(q => q.course === cid)).slice(0, n).map(q => ({
+function start(cid, mode, n, topic = '') {
+  const qs = shuffle(poolFor(cid, topic)).slice(0, n).map(q => ({
     id: q.id, order: q.fixed ? [0, 1, 2, 3] : shuffle([0, 1, 2, 3]), pick: null, flag: false
   }));
-  run = { cid, mode, qs, i: 0, startedAt: Date.now(), limit: mode === 'exam' ? n * SEC_PER_Q : 0, done: false };
+  run = { cid, mode, topic, qs, i: 0, startedAt: Date.now(), limit: mode === 'exam' ? n * SEC_PER_Q : 0, done: false };
   save(); showQuestion();
 }
 function save() { if (run) store.set('run', run); }
@@ -91,7 +97,7 @@ function startTimer() {
 
 function showQuestion() {
   const c = course(run.cid), cur = run.qs[run.i], q = qById(cur.id);
-  setBar(`${c.title} · ${run.mode === 'exam' ? 'Exam' : 'Practice'} mode`, true);
+  setBar(`${c.title}${run.topic ? ' · ' + run.topic : ''} · ${run.mode === 'exam' ? 'Exam' : 'Practice'}`, true);
   startTimer();
   const answered = run.mode === 'practice' && cur.pick !== null;
   app.innerHTML = `
@@ -164,7 +170,7 @@ function finish(timeUp) {
   run.done = true; run.endedAt = Date.now();
   const right = run.qs.filter(x => x.pick === qById(x.id).a).length, pct = Math.round(right / run.qs.length * 100);
   run.result = { right, pct, timeUp };
-  if (run.mode === 'exam') {
+  if (run.mode === 'exam' && !run.topic) {
     const best = store.get('best', {}), b = best[run.cid];
     if (!b || pct > b.pct) { best[run.cid] = { pct, at: run.endedAt }; store.set('best', best); }
   }
@@ -194,7 +200,7 @@ function results(filter) {
       <p class="qtext">${q.q}</p>${q.fig ? `<div class="fig"><img src="${q.fig}" alt=""></div>` : ''}
       ${x.order.map((oi, j) => `<div class="opt ${oi === q.a ? 'right' : oi === x.pick ? 'wrong' : ''}"><span class="L">${LETTERS[j]}</span><span>${q.o[oi]}</span></div>`).join('')}
       <div class="explain">${q.e}</div><div class="src">${q.src}</div></div>`).join('')}`;
-  $('#again').onclick = () => start(run.cid, run.mode, n);
+  $('#again').onclick = () => start(run.cid, run.mode, n, run.topic);
   $('#toHome').onclick = home;
   app.querySelectorAll('.tabs button').forEach(b => b.onclick = () => results(b.dataset.f));
   scrollTo(0, 0);
