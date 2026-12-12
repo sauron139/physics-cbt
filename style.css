@@ -81,3 +81,5 @@ select { font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(
 [hidden] { display: none !important; }
 
 .course:disabled { opacity: .55; cursor: default; }
+select { max-width: 100%; }
+label.pick select { flex: 1; min-width: 0; }

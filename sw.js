@@ -1,7 +1,7 @@
 /* Offline support: cache the app shell; questions.json is fetched fresh when online, cached for offline. */
-const CACHE = 'phy-cbt-v3';
+const CACHE = 'phy-cbt-v4';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'questions.json', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png'];
+  'icons/icon-192.png', 'icons/icon-512.png', 'figs/phy101-ca-forces.svg', 'figs/phy101-ca-bernoulli-tube.svg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

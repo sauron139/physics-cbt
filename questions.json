@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12e",
+ "version": "2026-12-12f",
  "courses": [
   {
    "id": "PHY101",
@@ -748,7 +748,7 @@
     "30%"
    ],
    "a": 2,
-   "e": "W = 1200 − 900 = 300 J. Efficiency = W/Q_H = 300/1200 = 25%."
+   "e": "W = 1200 − 900 = 300 J. Efficiency = W/Q<sub>H</sub> = 300/1200 = 25%."
   },
   {
    "id": "CA2526A-12",
@@ -763,7 +763,7 @@
     "400 J"
    ],
    "a": 1,
-   "e": "W = efficiency × Q_H = 0.25 × 800 = 200 J."
+   "e": "W = efficiency × Q<sub>H</sub> = 0.25 × 800 = 200 J."
   },
   {
    "id": "CA2526A-01",
@@ -1214,9 +1214,1492 @@
    ],
    "a": 2,
    "e": "Boyle's law: halving the volume doubles the pressure: 2.4 × 10⁵ Pa."
+  },
+  {
+   "id": "PHY101CA-001",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following respectively represents a fundamental, derived and supplementary unit?",
+   "o": [
+    "Metre, Ampere, Radian",
+    "Ampere, Metre, Steradian",
+    "Mole, Newton, Radian",
+    "Newton, Mole, Steradian"
+   ],
+   "a": 2,
+   "e": "Mole is a base (fundamental) unit, the newton (kg m s⁻²) is derived, and the radian is a supplementary unit."
+  },
+  {
+   "id": "PHY101CA-002",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following are the correct S.I. units of the quantities indicated? I. Ns (Momentum) II. Nm (Work) III. Watt/s (Power) IV. kgm/s² (Force)",
+   "o": [
+    "I and II only",
+    "I, II and III only",
+    "I, II and IV only",
+    "I, II, III and IV only"
+   ],
+   "a": 2,
+   "e": "N s = kg m/s (momentum) ✓; N m = J (work) ✓; kg m/s² = N (force) ✓. Power is measured in watts, not watt per second, so III is wrong."
+  },
+  {
+   "id": "PHY101CA-003",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following is a correct dimension of work?",
+   "o": [
+    "ML⁻²T⁻²",
+    "ML²T⁻²",
+    "MLT⁻²",
+    "ML⁻²T⁻¹"
+   ],
+   "a": 1,
+   "e": "Work = force × distance = (MLT⁻²)(L) = ML²T⁻²."
+  },
+  {
+   "id": "PHY101CA-004",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "What are the units of power?",
+   "o": [
+    "kg m²/s²",
+    "kg m²/s³",
+    "kg m³/s²",
+    "kg m²/s"
+   ],
+   "a": 1,
+   "e": "Power = work ÷ time = (kg m²/s²) ÷ s = kg m²/s³ (= watt)."
+  },
+  {
+   "id": "PHY101CA-005",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA",
+   "q": "Which of the following derived units is NOT a unit of electrical power?",
+   "o": [
+    "joule/second",
+    "ampere × volt",
+    "ampere/volt",
+    "volt²/ohm"
+   ],
+   "a": 2,
+   "e": "P = W/t = IV = V²/R. Ampere ÷ volt is 1/ohm (conductance), not power."
+  },
+  {
+   "id": "PHY101CA-006",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "The position of a particle is y = at − bt². The dimensions of a and b are respectively:",
+   "o": [
+    "L²/T, L³/T²",
+    "LT, L²/T",
+    "L³/T, T²/L",
+    "L/T, L/T²"
+   ],
+   "a": 3,
+   "e": "Each term must have the dimension of length: [a]T = L so [a] = L/T; [b]T² = L so [b] = L/T²."
+  },
+  {
+   "id": "PHY101CA-007",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "If v = (d/E)ˣ, where v is the velocity of sound, E is the elasticity (modulus) and d is the density, find x.",
+   "o": [
+    "1",
+    "½",
+    "2",
+    "−½"
+   ],
+   "a": 3,
+   "e": "Speed of sound v = √(E/d) = (E/d)^½ = (d/E)^(−½), so x = −½."
+  },
+  {
+   "id": "PHY101CA-009",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Physical quantities that cannot be described with the help of other quantities are called:",
+   "o": [
+    "base quantities",
+    "derived quantities",
+    "mechanical quantities",
+    "principal quantities"
+   ],
+   "a": 0,
+   "e": "Base (fundamental) quantities such as mass, length and time are independent; all others are derived from them."
+  },
+  {
+   "id": "PHY101CA-010",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "The dimensions of a physical quantity are the .... to which the fundamental units must be .... to obtain the unit of the given physical quantity.",
+   "o": [
+    "scales, calibrated",
+    "system, scaled",
+    "powers, raised",
+    "methods, applied"
+   ],
+   "a": 2,
+   "e": "Dimensions are the powers to which the base units are raised (e.g. force = M¹L¹T⁻²)."
+  },
+  {
+   "id": "PHY101CA-012",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Suppose A = BC, where A has dimension L/M and C has dimension L/T. Then B has dimension:",
+   "o": [
+    "T/M",
+    "M/T",
+    "LT/M",
+    "L²/MT"
+   ],
+   "a": 0,
+   "e": "[B] = [A]/[C] = (L/M) ÷ (L/T) = T/M."
+  },
+  {
+   "id": "PHY101CA-013",
+   "course": "PHY101",
+   "topic": "Units & dimensions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following pairs is wrong?",
+   "o": [
+    "Pressure – Barometer",
+    "Relative density – Pyrometer",
+    "Temperature – Thermometer",
+    "Earthquake – Seismograph"
+   ],
+   "a": 1,
+   "e": "A pyrometer measures very high temperatures. Relative density is measured with a hydrometer (or density bottle)."
+  },
+  {
+   "id": "PHY101CA-014",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following is a vector quantity?",
+   "o": [
+    "Speed",
+    "Time",
+    "Travelled distance",
+    "Velocity"
+   ],
+   "a": 3,
+   "e": "Velocity has magnitude and direction. Speed, time and distance are scalars."
+  },
+  {
+   "id": "PHY101CA-015",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Which of the following is a scalar quantity?",
+   "o": [
+    "Force",
+    "Altitude",
+    "Weight",
+    "Displacement"
+   ],
+   "a": 1,
+   "e": "Altitude (a height) is given by a number only. Force, weight and displacement have direction."
+  },
+  {
+   "id": "PHY101CA-016",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following physical quantities is NOT a vector?",
+   "o": [
+    "Pressure",
+    "Force",
+    "Electric field intensity",
+    "Momentum"
+   ],
+   "a": 0,
+   "e": "Pressure acts equally in all directions at a point and is a scalar."
+  },
+  {
+   "id": "PHY101CA-017",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following is NOT a vector quantity?",
+   "o": [
+    "Force",
+    "Acceleration",
+    "Weight",
+    "Distance"
+   ],
+   "a": 3,
+   "e": "Distance is a scalar; its vector partner is displacement."
+  },
+  {
+   "id": "PHY101CA-018",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Which of the following is a set of vectors?",
+   "o": [
+    "Velocity, magnetic field and momentum",
+    "Weight, volume and upthrust",
+    "Density, capacitance and distance",
+    "Mass, force and impulse"
+   ],
+   "a": 0,
+   "e": "All three in A have direction. Each other set contains a scalar (volume, density, capacitance, distance, mass)."
+  },
+  {
+   "id": "PHY101CA-019",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Among the following, which are scalar–vector pairs?",
+   "o": [
+    "Speed – velocity",
+    "Mass – weight",
+    "Distance – displacement",
+    "All of the above"
+   ],
+   "a": 3,
+   "e": "In each pair the first is a scalar and the second the related vector."
+  },
+  {
+   "id": "PHY101CA-020",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "The direction of the resultant R of two vectors A and B is given by:",
+   "o": [
+    "cos⁻¹[(A<sub>x</sub> + B<sub>x</sub>)/(A<sub>y</sub> + B<sub>y</sub>)]",
+    "tan⁻¹[(A<sub>y</sub> + B<sub>y</sub>)/(A<sub>x</sub> + B<sub>x</sub>)]",
+    "sin⁻¹[(A_xB_y − A_yB_x)/(AB)]",
+    "tan⁻¹(R<sub>y</sub>/R<sub>x</sub>)"
+   ],
+   "a": 3,
+   "e": "θ = tan⁻¹(R<sub>y</sub>/R<sub>x</sub>), the angle of the resultant measured from the x-axis. (Note: Option B is the same formula written out (R<sub>y</sub> = A<sub>y</sub> + B<sub>y</sub>, R<sub>x</sub> = A<sub>x</sub> + B<sub>x</sub>), so B and D are both correct. D is the expected answer.)"
+  },
+  {
+   "id": "PHY101CA-021",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Find the scalar product and the angle between A = 2i + 3j + k and B = −4i + 2j − k.",
+   "o": [
+    "−3, 100.1°",
+    "3, 100.1°",
+    "4, 200.1°",
+    "−4, 200.1°"
+   ],
+   "a": 0,
+   "e": "A·B = −8 + 6 − 1 = −3. |A| = √14, |B| = √21, cos θ = −3/√294 = −0.175, so θ = 100.1°."
+  },
+  {
+   "id": "PHY101CA-022",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Find the angle between A = 2i + 3j + 4k and B = i − 2j + 3k.",
+   "o": [
+    "46.6°",
+    "66.0°",
+    "39.7°",
+    "0.397°"
+   ],
+   "a": 1,
+   "e": "A·B = 2 − 6 + 12 = 8. |A| = √29, |B| = √14, cos θ = 8/√406 = 0.397, so θ = 66.6°. The closest option is 66.0°. (Note: The exact answer is 66.6°; 66.0° is the nearest option. (0.397 is cos θ, not the angle.))"
+  },
+  {
+   "id": "PHY101CA-023",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Find the angle between A = 3i + 4j − 2k and B = 2i − 6j + 3k.",
+   "o": [
+    "134.4°",
+    "73.4°",
+    "45.6°",
+    "129.5°"
+   ],
+   "a": 3,
+   "e": "A·B = 6 − 24 − 6 = −24. |A| = √29 = 5.39, |B| = 7, cos θ = −24/37.7 = −0.637, so θ = 129.5°."
+  },
+  {
+   "id": "PHY101CA-024",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Find the magnitude and direction of R = 7i − 12j.",
+   "o": [
+    "19 at 30°",
+    "19 at 60°",
+    "19 at −60°",
+    "14 at −60°"
+   ],
+   "a": 3,
+   "e": "|R| = √(49 + 144) = √193 = 13.9 ≈ 14. θ = tan⁻¹(−12/7) = −59.7° ≈ −60°."
+  },
+  {
+   "id": "PHY101CA-025",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Find the angle between these two vectors: A = 2i + 6j + 3k and B = 5i − 3j − 2k.",
+   "o": [
+    "40°",
+    "61°",
+    "85°",
+    "109°"
+   ],
+   "a": 3,
+   "e": "A·B = 10 − 18 − 6 = −14. |A| = 7, |B| = √38 = 6.16, cos θ = −14/43.2 = −0.325, so θ = 109°."
+  },
+  {
+   "id": "PHY101CA-026",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Three forces F₁, F₂ and F₃ are acting on a block as shown below. Find the resultant force in unit vector notation.",
+   "o": [
+    "6.5 i + 7.0 j",
+    "5.0 i + 3.5 j",
+    "6.5 i − 7.0 j",
+    "7.0 i + 6.5 j"
+   ],
+   "a": 0,
+   "e": "x: F₃ + F₁cos 30° = 3 + 3.46 = 6.5 N. y: F₂ + F₁sin 30° = 5 + 2 = 7.0 N. R = 6.5 i + 7.0 j.",
+   "fig": "figs/phy101-ca-forces.svg"
+  },
+  {
+   "id": "PHY101CA-027",
+   "course": "PHY101",
+   "topic": "Vectors & scalars",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A body moves in an x-y plane with velocity v m/s. The components of v are v<sub>x</sub> = 5 m/s and v<sub>y</sub> = 7 m/s along the x- and y-axes respectively. What is the magnitude and direction of the velocity?",
+   "o": [
+    "9.6 m/s, 54.5°",
+    "8.4 m/s, 54.5°",
+    "8.6 m/s, 54.5°",
+    "9.6 m/s, 20.0°"
+   ],
+   "a": 2,
+   "e": "|v| = √(25 + 49) = √74 = 8.6 m/s. θ = tan⁻¹(7/5) = 54.5° above the x-axis."
+  },
+  {
+   "id": "PHY101CA-028",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A car starts from rest with constant acceleration, covering 1200 m in 40 s. Calculate its velocity at this time.",
+   "o": [
+    "40 m/s",
+    "20 m/s",
+    "30 m/s",
+    "60 m/s"
+   ],
+   "a": 3,
+   "e": "s = ½at²: 1200 = ½a(1600), so a = 1.5 m/s². v = at = 1.5 × 40 = 60 m/s. (Or: average speed 30 m/s, final speed twice that.)"
+  },
+  {
+   "id": "PHY101CA-029",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "An object moves with a constant acceleration of 5 m/s². Which of the following statements is true?",
+   "o": [
+    "The object's velocity stays the same",
+    "The object moves 5 m each second",
+    "The object's acceleration increases by 5 m/s² each second",
+    "The object's velocity increases by 5 m/s each second"
+   ],
+   "a": 3,
+   "e": "Acceleration is the change of velocity per second: +5 m/s every second."
+  },
+  {
+   "id": "PHY101CA-030",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A toy car moves 8 m in 4 s at constant velocity. What is the car's velocity?",
+   "o": [
+    "1 m/s",
+    "2 m/s",
+    "3 m/s",
+    "4 m/s"
+   ],
+   "a": 1,
+   "e": "v = s/t = 8/4 = 2 m/s."
+  },
+  {
+   "id": "PHY101CA-031",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "An object released from rest at t = 0 slides down a frictionless incline 1 m during the first second. The distance travelled from t = 1 s to t = 2 s is:",
+   "o": [
+    "1 m",
+    "2 m",
+    "3 m",
+    "4 m"
+   ],
+   "a": 2,
+   "e": "From rest, s ∝ t². In 2 s it covers 4 × 1 m = 4 m, so in the second second it covers 4 − 1 = 3 m."
+  },
+  {
+   "id": "PHY101CA-032",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A stone is thrown straight downward with speed 20 m/s from a tall building. It strikes the ground 3.0 s later. How tall is the building? (g = 10 m/s²)",
+   "o": [
+    "45 m",
+    "60 m",
+    "90 m",
+    "105 m"
+   ],
+   "a": 3,
+   "e": "s = ut + ½gt² = 20 × 3 + ½ × 10 × 9 = 60 + 45 = 105 m."
+  },
+  {
+   "id": "PHY101CA-033",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A stone is tossed straight upward with initial velocity 30 m/s. What are its instantaneous velocity and acceleration at the highest point? (g = 10 m/s²)",
+   "o": [
+    "v = 0 m/s, a = 0 m/s²",
+    "v = 30 m/s, a = 10 m/s²",
+    "v = 0 m/s, a = 10 m/s²",
+    "v = 15 m/s, a = 5 m/s²"
+   ],
+   "a": 2,
+   "e": "At the top the velocity is momentarily zero, but gravity still acts: a = 10 m/s² downward."
+  },
+  {
+   "id": "PHY101CA-034",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A ball is thrown vertically upward from the ground with a speed of 20 m s⁻¹. How long does it take to reach its highest point and how high does the ball rise?",
+   "o": [
+    "2.4 s; 29.8 m",
+    "2.0 s; 20.0 m",
+    "2.5 s; 40 m",
+    "2.4 s; 31 m"
+   ],
+   "a": 1,
+   "e": "t = u/g = 20/10 = 2.0 s. h = u²/2g = 400/20 = 20.0 m (taking g = 10 m/s²)."
+  },
+  {
+   "id": "PHY101CA-035",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A body moves along a straight line. The motion is said to be:",
+   "o": [
+    "one-dimensional",
+    "two-dimensional",
+    "three-dimensional",
+    "may be any of these"
+   ],
+   "a": 0,
+   "e": "One coordinate is enough to describe position along a straight line."
+  },
+  {
+   "id": "PHY101CA-036",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "An object does free fall and it covers 60 m during the last 2 seconds of its motion. Find the height it is dropped from (g = 10 m/s²).",
+   "o": [
+    "120 m",
+    "200 m",
+    "80 m",
+    "30 m"
+   ],
+   "a": 2,
+   "e": "Total time T: ½gT² − ½g(T − 2)² = 60, so 5(4T − 4) = 60 and T = 4 s. Height = ½ × 10 × 16 = 80 m."
+  },
+  {
+   "id": "PHY101CA-037",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Over a short interval near t = 0, the position is x(t) = 27t − 4.0t³ (SI units). At the end of 1.0 s, the acceleration is:",
+   "o": [
+    "−2.0 m/s²",
+    "−4.0 m/s²",
+    "−12.0 m/s²",
+    "−24 m/s²"
+   ],
+   "a": 3,
+   "e": "v = dx/dt = 27 − 12t²; a = dv/dt = −24t. At t = 1 s, a = −24 m/s²."
+  },
+  {
+   "id": "PHY101CA-038",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "At time t = 0 a car has velocity 16 m/s. It slows down with acceleration a = −0.50t (SI units). At what time does it stop?",
+   "o": [
+    "64 s",
+    "32 s",
+    "16 s",
+    "8 s"
+   ],
+   "a": 3,
+   "e": "v = 16 − 0.25t². v = 0 when t² = 64, so t = 8 s."
+  },
+  {
+   "id": "PHY101CA-039",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A moving body covers distances proportional to the square of the time. Its acceleration is:",
+   "o": [
+    "increasing",
+    "decreasing",
+    "zero",
+    "constant"
+   ],
+   "a": 3,
+   "e": "s ∝ t² is the form s = ½at² with a constant."
+  },
+  {
+   "id": "PHY101CA-040",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "The acceleration a of a particle varies with time t as a = bt + c, where b and c are constants. What will be the velocity of the particle, which starts from rest, after time t?",
+   "o": [
+    "bt + ½ct²",
+    "ct + ½bt²",
+    "bt + ct²",
+    "ct + bt²"
+   ],
+   "a": 1,
+   "e": "v = ∫(bt + c) dt = ½bt² + ct (constant = 0 since it starts from rest)."
+  },
+  {
+   "id": "PHY101CA-041",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A car and a delivery truck both start from rest and accelerate at the same rate. However, the car accelerates for twice the amount of time as the truck. What is the final speed of the car compared to the truck?",
+   "o": [
+    "Half as much",
+    "The same",
+    "Twice as much",
+    "Four times as much"
+   ],
+   "a": 2,
+   "e": "v = at. Same a, twice the time, so twice the speed."
+  },
+  {
+   "id": "PHY101CA-042",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Two automobiles are 150 km apart and travelling toward each other. One automobile is moving at 60 km/h and the other at 40 km/h. In how many hours will they meet?",
+   "o": [
+    "2.5",
+    "2.0",
+    "1.75",
+    "1.5"
+   ],
+   "a": 3,
+   "e": "They close the gap at 60 + 40 = 100 km/h, so t = 150/100 = 1.5 h."
+  },
+  {
+   "id": "PHY101CA-043",
+   "course": "PHY101",
+   "topic": "Kinematics",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "When a stone is thrown directly upward with initial velocity 30 m/s, what is the maximum height and the time taken to reach it? (g = 10 m/s²)",
+   "o": [
+    "45 m in 3 s",
+    "90 m in 6 s",
+    "1.5 m in 3 s",
+    "90 m in 3 s"
+   ],
+   "a": 0,
+   "e": "t = u/g = 3 s; h = u²/2g = 900/20 = 45 m."
+  },
+  {
+   "id": "PHY101CA-044",
+   "course": "PHY101",
+   "topic": "Projectiles",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "The horizontal distance travelled by a ball thrown with initial velocity 20 m/s at 30° to the horizontal is:",
+   "o": [
+    "24 m",
+    "56 m",
+    "35.3 m",
+    "36.3 m"
+   ],
+   "a": 2,
+   "e": "R = u² sin 2θ/g = 400 × sin 60°/9.8 = 35.3 m (with g = 9.8 m/s²; g = 10 m/s² gives 34.6 m)."
+  },
+  {
+   "id": "PHY101CA-045",
+   "course": "PHY101",
+   "topic": "Projectiles",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A projectile is fired with speed 200 m/s at 30° above the horizontal. The maximum height reached is: (g = 10 m/s²)",
+   "o": [
+    "5 m",
+    "10 m",
+    "500 m",
+    "1000 m"
+   ],
+   "a": 2,
+   "e": "u<sub>y</sub> = 200 sin 30° = 100 m/s. H = u_y²/2g = 10 000/20 = 500 m."
+  },
+  {
+   "id": "PHY101CA-046",
+   "course": "PHY101",
+   "topic": "Projectiles",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A missile is launched with speed 50 m/s at 40° to the horizontal. The maximum height achieved is: (g = 10 m/s²)",
+   "o": [
+    "51.6 m",
+    "250.94 m",
+    "0.50 m",
+    "50.00 m"
+   ],
+   "a": 0,
+   "e": "u<sub>y</sub> = 50 sin 40° = 32.1 m/s. H = 32.1²/20 = 51.6 m."
+  },
+  {
+   "id": "PHY101CA-047",
+   "course": "PHY101",
+   "topic": "Projectiles",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A 0.2 kg red ball and a 0.4 kg green ball are thrown horizontally from a height of 3 m. The green ball's speed is 8 m/s and the red ball's is 4 m/s. Compared with the red ball, the time the green ball takes to reach the ground is:",
+   "o": [
+    "one-half as great",
+    "the same",
+    "twice as great",
+    "four times as great"
+   ],
+   "a": 1,
+   "e": "Time of fall depends only on the height (h = ½gt²), not on mass or horizontal speed."
+  },
+  {
+   "id": "PHY101CA-048",
+   "course": "PHY101",
+   "topic": "Projectiles",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A gun is held horizontally and fired. At the same time an identical bullet is dropped from the same height. Neglecting air resistance, which bullet hits the ground first?",
+   "o": [
+    "The bullet that was fired",
+    "The bullet that was dropped",
+    "It will be a tie",
+    "Cannot be determined"
+   ],
+   "a": 2,
+   "e": "Both start with zero vertical velocity and fall the same height, so they land together."
+  },
+  {
+   "id": "PHY101CA-049",
+   "course": "PHY101",
+   "topic": "Projectiles",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "If the bullets were not identical, and the dropped bullet had twice the mass, which would hit the ground first?",
+   "o": [
+    "The bullet that was fired",
+    "The bullet that was dropped",
+    "It will be a tie",
+    "Cannot be determined"
+   ],
+   "a": 2,
+   "e": "Without air resistance, all bodies fall with the same acceleration g; mass does not matter."
+  },
+  {
+   "id": "PHY101CA-050",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "What magnitude of net force is required to give a 135 kg refrigerator an acceleration of 1.40 m/s²?",
+   "o": [
+    "1.89 m",
+    "18.90 N",
+    "189.02 m",
+    "189.00 N"
+   ],
+   "a": 3,
+   "e": "F = ma = 135 × 1.40 = 189 N."
+  },
+  {
+   "id": "PHY101CA-051",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Which statement about Newton's third law is false? When two bodies interact, the forces are always:",
+   "o": [
+    "equal in magnitude",
+    "equal in magnitude and in the same direction",
+    "opposite in direction",
+    "equal in magnitude and in opposite directions"
+   ],
+   "a": 1,
+   "e": "Action and reaction are equal and OPPOSITE, acting on different bodies."
+  },
+  {
+   "id": "PHY101CA-052",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A 1000 kg load is being moved by a crane. Find the tension in the cable that supports the load as it is accelerating upward at 2 m s⁻². (g = 10 m s⁻²)",
+   "o": [
+    "9100 N",
+    "8900 N",
+    "12,000 N",
+    "8000 N"
+   ],
+   "a": 2,
+   "e": "T − mg = ma, so T = m(g + a) = 1000 × 12 = 12 000 N."
+  },
+  {
+   "id": "PHY101CA-053",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A car of mass 500 kg is accelerating at 1.5 m/s² against a resistance of 500 N. What is the engine force?",
+   "o": [
+    "4000 N",
+    "300 N",
+    "1250 N",
+    "2500 N"
+   ],
+   "a": 2,
+   "e": "F − 500 = 500 × 1.5 = 750, so F = 1250 N."
+  },
+  {
+   "id": "PHY101CA-054",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A car of mass 1000 kg moving at 100 km/h comes to a stop in 50 m. What is the magnitude of the force applied by the brakes?",
+   "o": [
+    "7720 N",
+    "1250 N",
+    "8530 N",
+    "7050 N"
+   ],
+   "a": 0,
+   "e": "u = 100/3.6 = 27.8 m/s. a = u²/2s = 771.6/100 = 7.72 m/s². F = ma = 7720 N."
+  },
+  {
+   "id": "PHY101CA-055",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "An elevator cab of mass 1600 kg moving downward at 12 m/s is brought to rest with constant deceleration in a distance of 42 m. Find the tension in the supporting cable.",
+   "o": [
+    "1.2 × 10⁴ N",
+    "1.8 × 10⁴ N",
+    "2.0 × 10⁴ N",
+    "2.5 × 10⁴ N"
+   ],
+   "a": 1,
+   "e": "Deceleration a = 12²/(2 × 42) = 1.71 m/s², directed upward. T = m(g + a) = 1600(9.8 + 1.71) = 1.84 × 10⁴ N ≈ 1.8 × 10⁴ N. (Note: The NAPS compilation gave C (2.0 × 10⁴ N); the working shows B is correct.)"
+  },
+  {
+   "id": "PHY101CA-056",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A car of mass 1000 kg is moving at 30 m/s when the brakes are applied, giving a frictional force of 5000 N. How long does it take to stop?",
+   "o": [
+    "5 s",
+    "6 s",
+    "10 s",
+    "12 s"
+   ],
+   "a": 1,
+   "e": "a = 5000/1000 = 5 m/s². t = 30/5 = 6 s."
+  },
+  {
+   "id": "PHY101CA-057",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "If the weight of a falling tennis ball is 1.0 N and the drag force on it is 0.2 N, the resultant force is:",
+   "o": [
+    "0.8 N",
+    "0.5 N",
+    "1 N",
+    "2 N"
+   ],
+   "a": 0,
+   "e": "Weight down, drag up: 1.0 − 0.2 = 0.8 N downward."
+  },
+  {
+   "id": "PHY101CA-058",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A body is in equilibrium when:",
+   "o": [
+    "No forces act on the body",
+    "The resultant force is zero",
+    "It is at rest",
+    "All options are correct"
+   ],
+   "a": 1,
+   "e": "Equilibrium means zero resultant force (it may still move at constant velocity)."
+  },
+  {
+   "id": "PHY101CA-059",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "When a body is in equilibrium, the vector sum of the forces acting on the body is:",
+   "o": [
+    "Maximum",
+    "Negative",
+    "Zero",
+    "Positive"
+   ],
+   "a": 2,
+   "e": "ΣF = 0."
+  },
+  {
+   "id": "PHY101CA-060",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Find the mass of an object attached to the hook of a spring balance which is fixed to the roof of a lift. The reading on the spring balance is 29.7 N when the lift goes down with an acceleration of 0.1 m/s².",
+   "o": [
+    "21.30 kg",
+    "3.00 kg",
+    "8.00 kg",
+    "5.60 kg"
+   ],
+   "a": 1,
+   "e": "Going down with acceleration a: reading = m(g − a). m = 29.7 ÷ (10 − 0.1) = 3.00 kg (with g = 9.8: 3.06 kg). (Note: The original wording is jumbled ('acceleration of 29.7 N is 0.1 m/s²'); it is shown here in its intended form.)"
+  },
+  {
+   "id": "PHY101CA-061",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "A ball is found at rest on a table. The upward supporting force on it is called the:",
+   "o": [
+    "upward force",
+    "static force",
+    "normal force",
+    "dynamic force"
+   ],
+   "a": 2,
+   "e": "The perpendicular contact force from a surface is the normal reaction (normal force)."
+  },
+  {
+   "id": "PHY101CA-062",
+   "course": "PHY101",
+   "topic": "Newton's laws & forces",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Which of the following is NOT an example of a non-conservative force?",
+   "o": [
+    "Frictional force",
+    "Elastic force",
+    "Push–pull force",
+    "Tension in a cord"
+   ],
+   "a": 1,
+   "e": "The elastic (spring) force is conservative: the work it does is stored and fully recoverable."
+  },
+  {
+   "id": "PHY101CA-063",
+   "course": "PHY101",
+   "topic": "Work, energy & power",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A 3 kg block is pulled up a frictionless inclined plane by a 30 N force parallel to the incline. If the plane is inclined at 35° to the horizontal, calculate the work done (in joules) by the 30 N force as the block moves a distance of 3 m up the incline.",
+   "o": [
+    "51.6",
+    "81.3",
+    "90.0",
+    "73.7"
+   ],
+   "a": 2,
+   "e": "The force is parallel to the motion: W = Fs = 30 × 3 = 90 J. (The angle and mass are not needed for the work done by this force.)"
+  },
+  {
+   "id": "PHY101CA-064",
+   "course": "PHY101",
+   "topic": "Work, energy & power",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A car of mass 1200 kg accelerates from rest to a speed of 25 m/s in a time of 8.0 s. What is the average power produced?",
+   "o": [
+    "7.10 kW",
+    "4.43 kW",
+    "47.00 kW",
+    "7.67 kW"
+   ],
+   "a": 2,
+   "e": "Work = gain in KE = ½ × 1200 × 25² = 375 000 J. P = 375 000/8 = 46 900 W ≈ 47 kW."
+  },
+  {
+   "id": "PHY101CA-065",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A force of 30 N acts on a ball for 1.5 s. If the ball moves off with a speed of 5 m/s after the force is withdrawn, what is its mass?",
+   "o": [
+    "5.4 kg",
+    "7.5 kg",
+    "9.0 kg",
+    "12.5 kg"
+   ],
+   "a": 2,
+   "e": "Impulse = change in momentum: 30 × 1.5 = m × 5, so m = 9.0 kg."
+  },
+  {
+   "id": "PHY101CA-066",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A 50 kg student threw a 0.40 kg ball with a speed of 20 m/s. What is the magnitude of the impulse exerted on the ball?",
+   "o": [
+    "8.0 N s",
+    "400 N s",
+    "78 N s",
+    "1000 N s"
+   ],
+   "a": 0,
+   "e": "Impulse = Δp = 0.40 × 20 = 8.0 N s."
+  },
+  {
+   "id": "PHY101CA-067",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "In a two-body collision:",
+   "o": [
+    "momentum is always conserved",
+    "kinetic energy is always conserved",
+    "neither is conserved",
+    "both are always conserved"
+   ],
+   "a": 0,
+   "e": "With no external force, momentum is conserved in every collision; KE only in elastic ones."
+  },
+  {
+   "id": "PHY101CA-068",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A 7.0 × 10⁻³ kg bullet moving at 200 m/s strikes and passes through a 0.15 kg can. If the can has a horizontal speed of 0.18 m/s after the collision, find the bullet's velocity after the collision.",
+   "o": [
+    "206 m/s",
+    "196 m/s",
+    "16 m/s",
+    "26 m/s"
+   ],
+   "a": 1,
+   "e": "0.007 × 200 = 0.007v + 0.15 × 0.18, so 1.4 = 0.007v + 0.027 and v = 196 m/s."
+  },
+  {
+   "id": "PHY101CA-069",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A ball of mass 0.40 kg moving left at 30 m/s hits a wall and rebounds to the right at 20 m/s. Find the impulse of the net force on the ball.",
+   "o": [
+    "4 N s",
+    "20 N s",
+    "8 N s",
+    "−4 N s"
+   ],
+   "a": 1,
+   "e": "Take right as positive: Δp = 0.40 × (20 − (−30)) = 0.40 × 50 = 20 N s (to the right). (Note: The NAPS compilation gave C (8 N s); the working shows B is correct.)"
+  },
+  {
+   "id": "PHY101CA-070",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A 6.0 × 10⁻² kg tennis ball moving at 12 m/s is struck by a racket and rebounds at 18 m/s in the opposite direction. What is the change in its momentum?",
+   "o": [
+    "3.6 kg m/s",
+    "1.8 kg m/s",
+    "0.36 kg m/s",
+    "36 kg m/s"
+   ],
+   "a": 1,
+   "e": "Δp = 0.06 × (18 − (−12)) = 0.06 × 30 = 1.8 kg m/s (in the rebound direction)."
+  },
+  {
+   "id": "PHY101CA-072",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Two balls of equal mass are dropped from 2 m and both bounce back to 1.8 m. The steel ball is in contact with the floor for 0.04 s and the rubber ball for 0.09 s. Which exerts the greater impulse on the floor?",
+   "o": [
+    "Both have the same impulse",
+    "Steel ball",
+    "Rubber ball",
+    "Insufficient information"
+   ],
+   "a": 0,
+   "e": "Same mass and same velocities before and after, so the same change in momentum, i.e. the same impulse. The shorter contact time only means a larger average force."
+  },
+  {
+   "id": "PHY101CA-073",
+   "course": "PHY101",
+   "topic": "Momentum, impulse & collisions",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "A 0.15 kg glider moving right at 0.80 m/s collides elastically with a 0.30 kg glider moving left at 2.20 m/s. Find their final velocities (right positive).",
+   "o": [
+    "−3.20 m/s, −0.20 m/s",
+    "2.5 m/s, −1.5 m/s",
+    "1.2 m/s, 0.8 m/s",
+    "0.5 m/s, 1.2 m/s"
+   ],
+   "a": 0,
+   "e": "Elastic 1-D collision: v₁ = [(m₁ − m₂)u₁ + 2m₂u₂]/(m₁ + m₂) = [(−0.15)(0.80) + 2(0.30)(−2.20)]/0.45 = −3.20 m/s; v₂ = [2m₁u₁ + (m₂ − m₁)u₂]/(m₁ + m₂) = [0.24 − 0.33]/0.45 = −0.20 m/s."
+  },
+  {
+   "id": "PHY101CA-074",
+   "course": "PHY101",
+   "topic": "Circular motion & gravitation",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "A 1.5 kg particle resting on a smooth table is attached to a fixed point by a rope 1.2 m long and makes 300 rev/min. Find the tension in the rope.",
+   "o": [
+    "3600 N",
+    "1800 N",
+    "200 N",
+    "3000 N"
+   ],
+   "a": 1,
+   "e": "ω = 300 × 2π/60 = 31.4 rad/s. T = mω²r = 1.5 × 987 × 1.2 = 1780 N ≈ 1800 N."
+  },
+  {
+   "id": "PHY101CA-075",
+   "course": "PHY101",
+   "topic": "Circular motion & gravitation",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "Tarzan (mass 90 kg) swings from a vine 3 m long. His speed at the bottom of the swing is 4.0 m/s. Find his centripetal acceleration and the net force on him.",
+   "o": [
+    "5.33 m/s², 480 N",
+    "8.33 m/s², 440 N",
+    "53.3 m/s², 408 N",
+    "5.63 m/s², 804 N"
+   ],
+   "a": 0,
+   "e": "a = v²/r = 16/3 = 5.33 m/s². F_net = ma = 90 × 5.33 = 480 N (towards the centre)."
+  },
+  {
+   "id": "PHY101CA-077",
+   "course": "PHY101",
+   "topic": "Circular motion & gravitation",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Calculate the escape velocity from the surface of a body whose mass is 7.34 × 10²² kg and radius is 1.738 × 10⁶ m. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "o": [
+    "2374 m/s",
+    "3562 m/s",
+    "4748 m/s",
+    "5231 m/s"
+   ],
+   "a": 0,
+   "e": "v = √(2GM/R) = √(2 × 6.67 × 10⁻¹¹ × 7.34 × 10²² ÷ 1.738 × 10⁶) = √(5.63 × 10⁶) = 2374 m/s. (These are the Moon's mass and radius.)"
+  },
+  {
+   "id": "PHY101CA-078",
+   "course": "PHY101",
+   "topic": "Circular motion & gravitation",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "The mean diameters of Mars and Earth are 6.9 × 10³ km and 1.3 × 10⁴ km. Find the gravitational acceleration on Mars and the escape speed from Mars.",
+   "o": [
+    "3.8 m/s², 5.0 km/s",
+    "8.3 m/s², 50 m/s",
+    "5 m/s², 38 m/s",
+    "6.9 m/s², 134 km/s"
+   ],
+   "a": 0,
+   "e": "This also needs Mars's mass, about 0.11 × Earth's. g_Mars = 0.11 × 9.8 × (1.3/0.69)² ≈ 3.8 m/s². v_esc = √(2gR) = √(2 × 3.8 × 3.45 × 10⁶) ≈ 5.0 km/s. (Note: The compiled question leaves out the mass of Mars (0.11 × Earth's mass in the textbook version), without which it cannot be solved.)"
+  },
+  {
+   "id": "PHY101CA-079",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A turntable rotates through 6 radians in 3 seconds, accelerating uniformly from rest. What is its angular acceleration?",
+   "o": [
+    "1 rad/s²",
+    "0.33 rad/s²",
+    "3 rad/s²",
+    "1.33 rad/s²"
+   ],
+   "a": 3,
+   "e": "θ = ½αt²: 6 = ½α(9), so α = 1.33 rad/s²."
+  },
+  {
+   "id": "PHY101CA-081",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A wheel rotates freely at 800 rev/min. A second wheel with twice the rotational inertia, initially at rest, is suddenly coupled to it. What is the final angular speed?",
+   "o": [
+    "170 rev/min",
+    "267 rev/min",
+    "180 rev/min",
+    "290 rev/min"
+   ],
+   "a": 1,
+   "e": "Conservation of angular momentum: Iω = 3Iω_f, so ω_f = 800/3 = 267 rev/min."
+  },
+  {
+   "id": "PHY101CA-082",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A body with moment of inertia 5 kg m² rotates at 1 rad/s. What is its angular momentum?",
+   "o": [
+    "5 kg m²/s",
+    "0.8 kg m²/s",
+    "12.5 kg m²/s",
+    "2.5 kg m²/s"
+   ],
+   "a": 0,
+   "e": "L = Iω = 5 × 1 = 5 kg m²/s."
+  },
+  {
+   "id": "PHY101CA-083",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A body with moment of inertia 15 kg m² rotates at 1 rad/s. What is its angular momentum?",
+   "o": [
+    "5 kg m²/s",
+    "8 kg m²/s",
+    "12.5 kg m²/s",
+    "15 kg m²/s"
+   ],
+   "a": 3,
+   "e": "L = Iω = 15 × 1 = 15 kg m²/s."
+  },
+  {
+   "id": "PHY101CA-084",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "The moment of inertia about the axis passing through the centre of mass of a flywheel of radius 20 cm is 0.3 kg m². Calculate the mass of the flywheel mounted on a horizontal axle.",
+   "o": [
+    "13.733 kg",
+    "49.20 kg",
+    "50.73 kg",
+    "15.00 kg"
+   ],
+   "a": 3,
+   "e": "Treat the flywheel as a uniform disc: I = ½MR², so M = 2I/R² = 0.6/0.04 = 15.0 kg. (Note: Assumes a uniform disc (I = ½MR²); as a ring (I = MR²) it would be 7.5 kg, which is not an option.)"
+  },
+  {
+   "id": "PHY101CA-085",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Calculate the moment of inertia of a solid cylinder of mass 10 kg and diameter 4 m about an axis through the centre.",
+   "o": [
+    "16 kg m²",
+    "40 kg m²",
+    "10 kg m²",
+    "20 kg m²"
+   ],
+   "a": 3,
+   "e": "R = 2 m. I = ½MR² = ½ × 10 × 4 = 20 kg m²."
+  },
+  {
+   "id": "PHY101CA-086",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "The moment of inertia of a hollow cylinder (inner radius R₁, outer radius R₂) about its axis is",
+   "o": [
+    "(1/12)MR²",
+    "(1/12)M(R₁² + R₂²)",
+    "(2/5)M(R₁² + R₂²)",
+    "(1/2)M(R₁² + R₂²)"
+   ],
+   "a": 3,
+   "e": "For a thick-walled hollow cylinder, I = ½M(R₁² + R₂²). (A thin hoop, R₁ = R₂ = R, gives MR².)"
+  },
+  {
+   "id": "PHY101CA-087",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A hoop of mass m rolls without slipping at speed v. Its rotational kinetic energy is:",
+   "o": [
+    "¼mv²",
+    "½mv²",
+    "⅛mv²",
+    "mv²"
+   ],
+   "a": 1,
+   "e": "I = mR² and ω = v/R, so KE_rot = ½Iω² = ½mv²."
+  },
+  {
+   "id": "PHY101CA-088",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A solid disc of mass m rolls without slipping at speed v. Its rotational kinetic energy is:",
+   "o": [
+    "¼mv²",
+    "½mv²",
+    "¾mv²",
+    "⅛mv²"
+   ],
+   "a": 0,
+   "e": "I = ½mR², so KE_rot = ½(½mR²)(v/R)² = ¼mv²."
+  },
+  {
+   "id": "PHY101CA-089",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A bicycle wheel (treated as a hoop) rolls without slipping. The ratio of its translational KE to its rotational KE is:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "½"
+   ],
+   "a": 0,
+   "e": "KE_trans = ½mv² and KE_rot = ½(mR²)(v/R)² = ½mv², so the ratio is 1."
+  },
+  {
+   "id": "PHY101CA-090",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A solid circular disc of radius 0.6 m and mass 90 kg is rotating at 460 rev/min. What tangential force applied at its rim will stop it in 20 s?",
+   "o": [
+    "15 N",
+    "−26 N",
+    "26 N",
+    "−65 N"
+   ],
+   "a": 3,
+   "e": "ω₀ = 48.2 rad/s; α = −48.2/20 = −2.41 rad/s². I = ½ × 90 × 0.36 = 16.2 kg m². τ = Iα = −39.0 N m, so F = τ/r = −65 N (the minus sign means it opposes the rotation)."
+  },
+  {
+   "id": "PHY101CA-091",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A horizontal disc of rotational inertia 0.01 kg m² and radius 20 cm is rotating at 4 rad/s. A 150 g lump of putty drops onto its edge and sticks. What is the new angular speed?",
+   "o": [
+    "1.3 rad/s",
+    "2.5 rad/s",
+    "3.3 rad/s",
+    "4.0 rad/s"
+   ],
+   "a": 1,
+   "e": "Putty adds I = mr² = 0.15 × 0.04 = 0.006 kg m². ω_f = (0.01 × 4)/(0.016) = 2.5 rad/s. (Note: The NAPS compilation gave A (1.3 rad/s); the working shows B is correct.)"
+  },
+  {
+   "id": "PHY101CA-093",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "By the principle of conservation of angular momentum, when the net external torque acting on a system is zero, the total angular momentum of the system is",
+   "o": [
+    "Zero",
+    "Decreasing",
+    "Increasing",
+    "Unchanging"
+   ],
+   "a": 3,
+   "e": "τ = dL/dt; zero torque means L is constant."
+  },
+  {
+   "id": "PHY101CA-094",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "The motion of a rigid body consists of",
+   "o": [
+    "Rotational motion only",
+    "Translational motion",
+    "Oscillatory motion",
+    "Translational and rotational motion"
+   ],
+   "a": 3,
+   "e": "General rigid-body motion = translation of the centre of mass + rotation about it."
+  },
+  {
+   "id": "PHY101CA-095",
+   "course": "PHY101",
+   "topic": "Rotational motion",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A solid ball starts from rest and rolls without slipping down a ramp of height h = 2 m. The ball's mass is m and its radius is R. What is the ball's final centre-of-mass velocity?",
+   "o": [
+    "Cannot be determined from the information given",
+    "v = √(2gh)",
+    "v = √(gh)",
+    "v = √(10gh/7)"
+   ],
+   "a": 3,
+   "e": "mgh = ½mv² + ½(⅖mR²)(v/R)² = (7/10)mv², so v = √(10gh/7) (≈ 5.3 m/s here). Mass and radius cancel."
+  },
+  {
+   "id": "PHY101CA-096",
+   "course": "PHY101",
+   "topic": "Equilibrium & centre of mass",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A metre rule balances when pivoted at the 50 cm mark because:",
+   "o": [
+    "the distance is equal on both sides",
+    "the force is maximum",
+    "both sides are equal in length and force",
+    "the weight is negligible"
+   ],
+   "a": 0,
+   "e": "For a uniform rule the centre of gravity is at 50 cm, so equal lengths (and weights) on each side give equal and opposite moments."
+  },
+  {
+   "id": "PHY101CA-097",
+   "course": "PHY101",
+   "topic": "Equilibrium & centre of mass",
+   "src": "NAPS past questions · 2025/26 CA, Group B",
+   "q": "Two boxes of masses 3 kg and 7 kg are attached to the ends of a massless metre rule. At what distance from the 7 kg mass should the pivot be placed to keep it in equilibrium?",
+   "o": [
+    "30 cm",
+    "35 cm",
+    "15 cm",
+    "25 cm"
+   ],
+   "a": 0,
+   "e": "Moments: 7x = 3(100 − x), so 10x = 300 and x = 30 cm."
+  },
+  {
+   "id": "PHY101CA-098",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "Which of the following is correct about fluids? I. They conform to the boundaries of any container. II. They can withstand shearing stress. III. They possess the ability to flow.",
+   "o": [
+    "I & II",
+    "II & III",
+    "I & III",
+    "I, II & III"
+   ],
+   "a": 2,
+   "e": "Fluids take the shape of their container and flow. They cannot withstand a shear stress (they keep deforming under it)."
+  },
+  {
+   "id": "PHY101CA-099",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "If the density of air is 1.3 kg m⁻³, the mass of air in a room measuring 8 m × 5 m × 4 m is",
+   "o": [
+    "220 kg",
+    "215 kg",
+    "218 kg",
+    "208 kg"
+   ],
+   "a": 3,
+   "e": "V = 160 m³; m = ρV = 1.3 × 160 = 208 kg."
+  },
+  {
+   "id": "PHY101CA-100",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group A",
+   "q": "A small metal sphere of diameter 10 mm is dropped into glycerine. The viscous force is 2.5 N at a terminal velocity of 6 m/s. Calculate the coefficient of viscosity η.",
+   "o": [
+    "3.01 N s/m²",
+    "5.60 N s/m²",
+    "4.42 N s/m²",
+    "2.32 N s/m²"
+   ],
+   "a": 2,
+   "e": "Stokes' law F = 6πηrv: η = 2.5/(6π × 0.005 × 6) = 4.42 N s/m²."
+  },
+  {
+   "id": "PHY101CA-101",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "An ideal fluid flows through a pipe of radius r at speed v₀. A viscous liquid now flows through the same pipe at the same volume flow rate. The maximum speed of a fluid particle in the pipe is:",
+   "o": [
+    "0",
+    "½v₀",
+    "v₀",
+    "2v₀"
+   ],
+   "a": 3,
+   "e": "In laminar (Poiseuille) flow the profile is parabolic and the maximum speed is twice the average. Same flow rate means the average is v₀, so v_max = 2v₀."
+  },
+  {
+   "id": "PHY101CA-102",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "Mercury is used in a barometer even though it is costly. Why is water not used?",
+   "o": [
+    "The height would be too large",
+    "The height would be too small",
+    "It would not be clear to read",
+    "It would not last long"
+   ],
+   "a": 0,
+   "e": "Water is 13.6 times less dense, so a water barometer would need a column about 10.3 m tall."
+  },
+  {
+   "id": "PHY101CA-103",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A small force implies ………….. pressure",
+   "o": [
+    "small",
+    "large",
+    "unchanged",
+    "either small or large"
+   ],
+   "a": 3,
+   "e": "P = F/A. A small force gives a small pressure over a large area but a large pressure over a tiny area (e.g. a pin), so it can be either."
+  },
+  {
+   "id": "PHY101CA-104",
+   "course": "PHY101",
+   "topic": "Fluids",
+   "src": "NAPS past questions · 2025/26 CA, Group H",
+   "q": "A non-viscous liquid of constant density ρ flows in streamline motion along a tube of variable cross-section, inclined in a vertical plane as shown. The areas of cross-section at points P and Q, at heights h₁ and h₂, are A₁ and A₂. The velocity of the liquid at P is v₁. Find the work done on a small volume ΔV of fluid by the neighbouring fluid as it moves from P to Q.",
+   "o": [
+    "P<sub>A</sub> + ρΔV(h₂ − h₁)",
+    "½ρΔV(A₁²/A₂² − 1)v₁² + ρΔVg(h₂ − h₁)",
+    "½ρv₁²(h₂ − h₁) + ρΔVg(A₂ − A₁)",
+    "½ρv₁²(A₁²/A₂²) + ρΔVg(h₂ − h₁)"
+   ],
+   "a": 1,
+   "e": "Work done by the surrounding fluid = gain in KE + gain in PE. v₂ = v₁A₁/A₂, so ΔKE = ½ρΔV(v₂² − v₁²) = ½ρΔV(A₁²/A₂² − 1)v₁², and ΔPE = ρΔVg(h₂ − h₁).",
+   "fig": "figs/phy101-ca-bernoulli-tube.svg"
   }
  ],
  "topicOrder": [
+  "Units & dimensions",
+  "Vectors & scalars",
+  "Kinematics",
+  "Projectiles",
+  "Newton's laws & forces",
+  "Work, energy & power",
+  "Momentum, impulse & collisions",
+  "Circular motion & gravitation",
+  "Rotational motion",
+  "Equilibrium & centre of mass",
+  "Fluids",
   "Temperature & thermometry",
   "Heat & calorimetry",
   "Thermal expansion",
